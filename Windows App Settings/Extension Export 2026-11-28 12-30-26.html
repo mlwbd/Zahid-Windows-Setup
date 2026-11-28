@@ -1,0 +1,819 @@
+<!DOCTYPE html>
+<html lang="en">
+<!-- This file was created by Extension Exporter v4.1.3 -->
+<!-- Chrome Web Store: https://chromewebstore.google.com/detail/extension-exporter/doikmfpjbcjjimnbablebijofdbgfepb -->
+<!-- GitHub repo: https://github.com/asheroto/Extension-Exporter -->
+
+<head>
+    <meta charset="UTF-8">
+    <title>Extension Export 11/28/2026 12:30:26 PM</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light dark">
+    <meta name="generator" content="https://chromewebstore.google.com/detail/doikmfpjbcjjimnbablebijofdbgfepb">
+    <meta name="exporter-version" content="4.1.3">
+    <link rel="icon" href="data:image/png;base64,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" type="image/png">
+    <style>
+        /* Self-contained on purpose: system fonts only, icons embedded as data URIs */
+        :root {
+            color-scheme: light dark;
+            --paper: #F4F6F9;
+            --surface: #FFFFFF;
+            --ink: #1D2230;
+            --muted: #5B6272;
+            --rule: #DDE1E8;
+            --row-hover: #F0F3F7;
+            --amber: #FFC107;
+            --enabled: #2E7D32;
+            --disabled: #C62828;
+            --neutral: #8A93A3;
+            --font-display: "Bahnschrift", "DIN Alternate", "Avenir Next Condensed", "Roboto Condensed", system-ui, sans-serif;
+            --font-body: system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            --font-mono: ui-monospace, "Cascadia Mono", "SF Mono", Consolas, monospace;
+        }
+
+        /* Screen only, so printing always uses the light theme */
+        @media screen and (prefers-color-scheme: dark) {
+            :root {
+                --paper: #12151C;
+                --surface: #191D26;
+                --ink: #E6E9EF;
+                --muted: #9AA2B1;
+                --rule: #2B313D;
+                --row-hover: #20252F;
+                --enabled: #6FCF73;
+                --disabled: #FF7A72;
+                --neutral: #6B7383;
+            }
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: var(--paper);
+            color: var(--ink);
+            font: 15px/1.5 var(--font-body);
+        }
+
+        .page {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 32px 32px 48px;
+        }
+
+        a {
+            color: inherit;
+        }
+
+        :focus-visible {
+            outline: 2px solid var(--amber);
+            outline-offset: 2px;
+        }
+
+        /* Masthead: logo, condensed title, amber rule */
+        .masthead {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            padding-bottom: 20px;
+            border-bottom: 3px solid var(--amber);
+        }
+
+        .masthead .logo {
+            width: 72px;
+            height: 72px;
+            flex: none;
+        }
+
+        .masthead h1 {
+            margin: 0 0 4px;
+            font-family: var(--font-display);
+            font-variation-settings: "wdth" 80;
+            font-weight: 600;
+            font-size: 44px;
+            line-height: 1;
+        }
+
+        .meta,
+        .summary {
+            margin: 0;
+            font-size: 14px;
+        }
+
+        .meta {
+            color: var(--muted);
+        }
+
+        /* Toolbar */
+        .toolbar {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 12px 32px;
+            padding: 16px 0;
+            border-bottom: 1px solid var(--rule);
+        }
+
+        .toolbar-group {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .toolbar-label {
+            margin-right: 4px;
+            font-size: 14px;
+            color: var(--muted);
+        }
+
+        button {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            padding: 6px 12px;
+            font: inherit;
+            font-size: 14px;
+            color: var(--ink);
+            background: var(--surface);
+            border: 1px solid var(--rule);
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            border-color: var(--muted);
+        }
+
+        button[aria-pressed="true"] {
+            color: var(--surface);
+            background: var(--ink);
+            border-color: var(--ink);
+        }
+
+        /* Icons are masks, so they take the text color in both themes */
+        .icon {
+            display: inline-block;
+            flex: none;
+            width: 16px;
+            height: 16px;
+            vertical-align: middle;
+            background-color: currentColor;
+            -webkit-mask: var(--icon) center / contain no-repeat;
+            mask: var(--icon) center / contain no-repeat;
+        }
+
+        .icon-text { --icon: url("data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiA/PjwhRE9DVFlQRSBzdmcgIFBVQkxJQyAnLS8vVzNDLy9EVEQgU1ZHIDEuMS8vRU4nICAnaHR0cDovL3d3dy53My5vcmcvR3JhcGhpY3MvU1ZHLzEuMS9EVEQvc3ZnMTEuZHRkJz48c3ZnIGhlaWdodD0iNTEycHgiIGlkPSJMYXllcl8xIiBzdHlsZT0iZW5hYmxlLWJhY2tncm91bmQ6bmV3IDAgMCA1MTIgNTEyOyIgdmVyc2lvbj0iMS4xIiB2aWV3Qm94PSIwIDAgNTEyIDUxMiIgd2lkdGg9IjUxMnB4IiB4bWw6c3BhY2U9InByZXNlcnZlIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIj48Zz48cGF0aCBkPSJNMzk4LjYsMTY5LjJjLTAuOS0yLjItMi00LjMtMy41LTYuMWwtODMuOC05MS43Yy0xLjktMi4xLTQuMi0zLjYtNi43LTQuOWMtMi45LTEuNS02LjEtMi4xLTkuNS0yLjFIMTM1LjIgICBjLTEyLjQsMC0yMi43LDEwLjYtMjIuNywyMy45djMzNS4yYzAsMTMuNCwxMC4zLDI0LjksMjIuNywyNC45aDI0My4xYzEyLjQsMCwyMi4yLTExLjUsMjIuMi0yNC45VjE3OS40ICAgQzQwMC41LDE3NS44LDQwMCwxNzIuMywzOTguNiwxNjkuMnogTTE2MC41LDE3OC42YzAtMS41LDEuOC0yLjEsMy40LTIuMWg3MC44YzEuNiwwLDIuOCwwLjYsMi44LDIuMXYxMC44YzAsMS40LTEuMSwzLjEtMi44LDMuMSAgIGgtNzAuOGMtMS42LDAtMy40LTEuNy0zLjQtMy4xVjE3OC42eiBNMTYwLjUsMzA2LjZjMC0xLjUsMS44LTIuMSwzLjQtMi4xaDEyMi4yYzEuNiwwLDIuNCwwLjYsMi40LDIuMXYxMC44YzAsMS40LTAuNywzLjEtMi40LDMuMSAgIEgxNjMuOWMtMS42LDAtMy40LTEuNy0zLjQtMy4xVjMwNi42eiBNMzIwLjUsMzgxLjRjMCwxLjQtMC43LDMuMS0yLjQsMy4xSDE2My45Yy0xLjYsMC0zLjQtMS43LTMuNC0zLjF2LTEwLjggICBjMC0xLjUsMS44LTIuMSwzLjQtMi4xaDE1NC4yYzEuNiwwLDIuNCwwLjYsMi40LDIuMVYzODEuNHogTTM1Mi41LDI1My40YzAsMS40LTAuNywzLjEtMi40LDMuMUgxNjMuOWMtMS42LDAtMy40LTEuNy0zLjQtMy4xICAgdi0xMC44YzAtMS41LDEuOC0yLjEsMy40LTIuMWgxODYuMmMxLjYsMCwyLjQsMC42LDIuNCwyLjFWMjUzLjR6IE0zMDUuNiwxNzcuNWMtNS42LDAtMTEuMS01LjItMTEuMS0xMS4zdi02Nmw3MS4yLDc3LjNIMzA1LjZ6Ii8+PC9nPjwvc3ZnPg=="); }
+        .icon-download { --icon: url("data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiA/Pjxzdmcgdmlld0JveD0iMCAwIDIwIDIwIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxwYXRoIGQ9Ik0xMyA4VjJIN3Y2SDJsOCA4IDgtOGgtNXpNMCAxOGgyMHYySDB2LTJ6Ii8+PC9zdmc+"); }
+        .icon-help { --icon: url("data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiA/PjxzdmcgaGVpZ2h0PSI0OCIgdmlld0JveD0iMCAwIDQ4IDQ4IiB3aWR0aD0iNDgiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHBhdGggZD0iTTAgMGg0OHY0OEgweiIgZmlsbD0ibm9uZSIvPjxwYXRoIGQ9Ik0yNCA0QzEyLjk1IDQgNCAxMi45NSA0IDI0czguOTUgMjAgMjAgMjAgMjAtOC45NSAyMC0yMFMzNS4wNSA0IDI0IDR6bTIgMzRoLTR2LTRoNHY0em00LjEzLTE1LjQ5bC0xLjc5IDEuODRDMjYuOSAyNS43OSAyNiAyNyAyNiAzMGgtNHYtMWMwLTIuMjEuOS00LjIxIDIuMzQtNS42NmwyLjQ5LTIuNTJDMjcuNTUgMjAuMSAyOCAxOS4xIDI4IDE4YzAtMi4yMS0xLjc5LTQtNC00cy00IDEuNzktNCA0aC00YzAtNC40MiAzLjU4LTggOC04czggMy41OCA4IDhjMCAxLjc2LS43MSAzLjM1LTEuODcgNC41MXoiLz48L3N2Zz4="); }
+        .icon-ai { --icon: url("data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgMjQgMjQiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHBhdGggZD0iTTEwIDJsMi40IDYuNkwxOSAxMWwtNi42IDIuNEwxMCAyMGwtMi40LTYuNkwxIDExbDYuNi0yLjR6Ii8+PHBhdGggZD0iTTE5IDE0bDEuMSAyLjlMMjMgMThsLTIuOSAxLjFMMTkgMjJsLTEuMS0yLjlMMTUgMThsMi45LTEuMXoiLz48L3N2Zz4="); }
+        .icon-stats { --icon: url("data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiA/Pjxzdmcgdmlld0JveD0iMCAwIDMyIDMyIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxkZWZzPjxzdHlsZT4uY2xzLTF7ZmlsbDpub25lO3N0cm9rZTojMDAwO3N0cm9rZS1saW5lY2FwOnJvdW5kO3N0cm9rZS1saW5lam9pbjpyb3VuZDtzdHJva2Utd2lkdGg6MnB4O308L3N0eWxlPjwvZGVmcz48dGl0bGUvPjxnIGlkPSJkYXNoYm9hcmQiPjxsaW5lIGNsYXNzPSJjbHMtMSIgeDE9IjMiIHgyPSIyOSIgeTE9IjI5IiB5Mj0iMjkiLz48bGluZSBjbGFzcz0iY2xzLTEiIHgxPSIzIiB4Mj0iMyIgeTE9IjMiIHkyPSIyOSIvPjxsaW5lIGNsYXNzPSJjbHMtMSIgeDE9IjE2IiB4Mj0iMTYiIHkxPSI3IiB5Mj0iMjUiLz48bGluZSBjbGFzcz0iY2xzLTEiIHgxPSIyMiIgeDI9IjIyIiB5MT0iMTEiIHkyPSIyNSIvPjxsaW5lIGNsYXNzPSJjbHMtMSIgeDE9IjEwIiB4Mj0iMTAiIHkxPSIxNiIgeTI9IjI1Ii8+PC9nPjwvc3ZnPg=="); }
+        .icon-security { --icon: url("data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiA/Pjxzdmcgdmlld0JveD0iMCAwIDY0IDY0IiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxnIGlkPSJFZmZpY2FjeV9yZXNlYXJjaGluZyI+PHBhdGggZD0iTTQwLjYzNDUsMjQuNTUyNmwuMjU1Ni0uMDQ4YTEuMzM0OSwxLjMzNDksMCwwLDAsMS4wODg5LTEuMzEyVjE5LjkzNkExLjMzNDgsMS4zMzQ4LDAsMCwwLDQwLjg5LDE4LjYyNGwtMy43NzM3LS43MDhhMi4wNTE3LDIuMDUxNywwLDAsMS0xLjU2NDktMS4zMTksMTQuNzk1MiwxNC43OTUyLDAsMCwwLS41OTIzLTEuNDM0NywyLjA1MTQsMi4wNTE0LDAsMCwxLC4xNzQ4LTIuMDM2NmwyLjE2NjgtMy4xNjc1YTEuMzM1MSwxLjMzNTEsMCwwLDAtLjE1OC0xLjY5NzVMMzQuODQsNS45NThBMS4zMzQ4LDEuMzM0OCwwLDAsMCwzMy4xNDI2LDUuOEwyOS45NzQ4LDcuOTY3YTIuMDUxOCwyLjA1MTgsMCwwLDEtMi4wMzY2LjE3NDgsMTQuNzAzNCwxNC43MDM0LDAsMCwwLTEuNDM0Ni0uNTkyNSwyLjA1MTYsMi4wNTE2LDAsMCwxLTEuMzE4OC0xLjU2NWwtLjcwOC0zLjc3MzhhMS4zMzQ5LDEuMzM0OSwwLDAsMC0xLjMxMi0xLjA4ODdIMTkuOTA4MmExLjMzNDYsMS4zMzQ2LDAsMCwwLTEuMzExOCwxLjA4ODdsLS43MDgsMy43NzM3QTIuMDUyOCwyLjA1MjgsMCwwLDEsMTYuNTcsNy41NDkzYTE0LjcwNywxNC43MDcsMCwwLDAtMS40MzQ4LjU5MjUsMi4wNTE0LDIuMDUxNCwwLDAsMS0yLjAzNjctLjE3NDhMOS45Myw1LjhhMS4zMzQ5LDEuMzM0OSwwLDAsMC0xLjY5NzUuMTU4TDUuOTMsOC4yNjA3YTEuMzM1MSwxLjMzNTEsMCwwLDAtLjE1OCwxLjY5NzVsMi4xNjcsMy4xNjc1YTIuMDUxNiwyLjA1MTYsMCwwLDEsLjE3NDgsMi4wMzY3LDE0Ljc0NjQsMTQuNzQ2NCwwLDAsMC0uNTkyNSwxLjQzNDcsMi4wNTIxLDIuMDUyMSwwLDAsMS0xLjU2NSwxLjMxODlsLTMuNzczNy43MDhhMS4zMzQ3LDEuMzM0NywwLDAsMC0xLjA4ODYsMS4zMTJ2My4yNTY2YTEuMzM0NywxLjMzNDcsMCwwLDAsMS4wODg2LDEuMzEybDMuNzczNy43MDc5YTIuMDUxNywyLjA1MTcsMCwwLDEsMS41NjUsMS4zMTg5QTE0LjczNDMsMTQuNzM0MywwLDAsMCw4LjExNCwyNy45NjZhMi4wNTE0LDIuMDUxNCwwLDAsMS0uMTc0OCwyLjAzNjZMNS43NzIyLDMzLjE3YTEuMzM1NSwxLjMzNTUsMCwwLDAsLjE1OCwxLjY5NzhsMi4zMDI3LDIuMzAyN2ExLjMzNDcsMS4zMzQ3LDAsMCwwLDEuNjk3NS4xNTc3bDMuMTY3Ny0yLjE2NjdhMi4wNTEzLDIuMDUxMywwLDAsMSwyLjAzNjctLjE3NDgsMTQuNzc3NSwxNC43Nzc1LDAsMCwwLDEuNDM0OC41OTI1LDIuMDUyMiwyLjA1MjIsMCwwLDEsMS4zMTg4LDEuNTY0OWwuNzA3OCwzLjc3MzdhMS4zMzQ4LDEuMzM0OCwwLDAsMCwxLjMxMiwxLjA4ODhoMy4yNTY2YTEuMzM0OCwxLjMzNDgsMCwwLDAsMS4zMTItMS4wODg4bC4wOTExLS40ODQ5YTE2Ljk5MTMsMTYuOTkxMywwLDAsMSwxNi4wNjY2LTE1Ljg4Wk0yMS41MzY2LDI5LjE0MDhhNy41NzY3LDcuNTc2NywwLDEsMSw3LjU3NjctNy41NzY2QTcuNTc2NSw3LjU3NjUsMCwwLDEsMjEuNTM2NiwyOS4xNDA4WiIvPjxwYXRoIGQ9Ik02MC40Njc1LDU2LjY2ODksNTMuNTE3Niw0OS42YTE0LjQwMzgsMTQuNDAzOCwwLDEsMC00LjQ5NDQsNC4yNzM3TDU2LjA4NjksNjEuMDVhMy4wOTc2LDMuMDk3NiwwLDAsMCw0LjM4MDYtNC4zODA2Wk00MS41ODM3LDQ5LjAwMzZhNy40MTg2LDcuNDE4NiwwLDEsMSw3LjQxODUtNy40MTg3QTcuNDE4Nyw3LjQxODcsMCwwLDEsNDEuNTgzNyw0OS4wMDM2WiIvPjwvZz48L3N2Zz4="); }
+
+        /* Sections, each marked with a status bar */
+        .extensions section {
+            margin-top: 36px;
+        }
+
+        .enabled { --status: var(--enabled); }
+        .disabled { --status: var(--disabled); }
+        .apps, .themes { --status: var(--neutral); }
+
+        .extensions h2 {
+            margin: 0 0 12px;
+            padding-left: 12px;
+            border-left: 4px solid var(--status);
+            font-family: var(--font-display);
+            font-variation-settings: "wdth" 85;
+            font-weight: 600;
+            font-size: 22px;
+            line-height: 1.2;
+        }
+
+        .count {
+            margin-left: 6px;
+            font-weight: 400;
+            color: var(--muted);
+        }
+
+        /* Hide empty sections */
+        .extensions > section:not(:has(tbody tr)) {
+            display: none;
+        }
+
+        /* Tables share a fixed layout so columns line up across sections */
+        .table-wrap {
+            overflow-x: auto;
+            background: var(--surface);
+            border: 1px solid var(--rule);
+            border-radius: 8px;
+        }
+
+        /* Narrow screens scroll the table sideways instead of crushing the description column */
+        table {
+            width: 100%;
+            min-width: 1000px;
+            table-layout: fixed;
+            border-collapse: collapse;
+        }
+
+        th {
+            padding: 8px 12px;
+            text-align: left;
+            font-size: 13px;
+            font-weight: 600;
+            color: var(--muted);
+            border-bottom: 1px solid var(--rule);
+        }
+
+        td {
+            padding: 8px 12px;
+            vertical-align: top;
+            border-top: 1px solid var(--rule);
+            overflow-wrap: anywhere;
+        }
+
+        tbody tr:first-child td {
+            border-top: 0;
+        }
+
+        tbody tr:hover {
+            background: var(--row-hover);
+        }
+
+        .col-name { width: 28%; }
+        .col-version { width: 110px; }
+        .col-id { width: 280px; white-space: nowrap; }
+        .col-links { width: 72px; white-space: nowrap; }
+
+        .col-name a {
+            font-weight: 500;
+            text-decoration: none;
+        }
+
+        .col-name a:hover {
+            text-decoration: underline;
+            text-decoration-color: var(--amber);
+            text-decoration-thickness: 2px;
+            text-underline-offset: 3px;
+        }
+
+        .col-version {
+            color: var(--muted);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .col-description {
+            font-size: 14px;
+            color: var(--muted);
+        }
+
+        .col-permissions {
+            width: 24%;
+            font-family: var(--font-mono);
+            font-size: 12.5px;
+            color: var(--muted);
+        }
+
+        .ext-id {
+            all: unset;
+            font-family: var(--font-mono);
+            font-size: 12.5px;
+            color: var(--muted);
+            cursor: copy;
+        }
+
+        .ext-id:hover {
+            color: var(--ink);
+        }
+
+        /* Restore the focus ring that "all: unset" removed */
+        .ext-id:focus-visible {
+            outline: 2px solid var(--amber);
+            outline-offset: 2px;
+        }
+
+        .ext-id.copied::after {
+            content: " copied";
+            font-family: var(--font-body);
+            color: var(--enabled);
+        }
+
+        .col-links a {
+            display: inline-flex;
+            padding: 2px;
+            color: var(--muted);
+        }
+
+        .col-links a:hover {
+            color: var(--ink);
+        }
+
+        /* Toggles */
+        body:not(.show-ids) .col-id,
+        body:not(.show-permissions) .col-permissions,
+        body:not(.show-stats-icons):not(.show-security-icons) .col-links,
+        body:not(.show-stats-icons) .link-stats,
+        body:not(.show-security-icons) .link-security {
+            display: none;
+        }
+
+        footer {
+            margin-top: 48px;
+            font-size: 13px;
+            color: var(--muted);
+        }
+
+        @media (max-width: 640px) {
+            .page {
+                padding: 20px 16px 40px;
+            }
+
+            .masthead .logo {
+                width: 56px;
+                height: 56px;
+            }
+
+            .masthead h1 {
+                font-size: 34px;
+            }
+        }
+
+        @media print {
+            :root {
+                color-scheme: light;
+            }
+
+            body {
+                background: #FFFFFF;
+            }
+
+            .toolbar,
+            footer {
+                display: none;
+            }
+
+            .table-wrap {
+                overflow: visible;
+                border: 0;
+            }
+
+            table {
+                min-width: 0;
+            }
+        }
+    </style>
+</head>
+
+<body class="show-ids show-stats-icons show-security-icons">
+    <main class="page">
+        <header class="masthead">
+            <img src="data:image/png;base64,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" alt="Extension Exporter logo" class="logo">
+            <div>
+                <h1>Installed extensions</h1>
+                <p class="meta">Exported 11/28/2026 12:30:26 PM</p>
+                <p class="summary">17 extensions (17 enabled, 0 disabled), 1 theme</p>
+            </div>
+        </header>
+
+        <div class="toolbar">
+            <div class="toolbar-group">
+                <button id="showTextOnly" type="button"><span class="icon icon-text"></span>Text-only listing</button>
+                <button id="downloadJson" type="button"><span class="icon icon-download"></span>Download JSON</button>
+                <button id="downloadCsv" type="button"><span class="icon icon-download"></span>Download CSV</button>
+                <button id="copyAiPrompt" type="button" title="Copies a prompt listing every extension, ready to paste into an AI assistant for a security review"><span class="icon icon-ai"></span>Copy AI prompt</button>
+                <button id="showHelp" type="button"><span class="icon icon-help"></span>Help</button>
+            </div>
+            <div class="toolbar-group">
+                <span class="toolbar-label">Show</span>
+                <button id="toggleIds" type="button" aria-pressed="true">IDs</button>
+                <button id="togglePermissions" type="button" aria-pressed="false">Permissions</button>
+                <button id="toggleStats" type="button" aria-pressed="true"><span class="icon icon-stats"></span>Stats links</button>
+                <button id="toggleSecurity" type="button" aria-pressed="true"><span class="icon icon-security"></span>Security reports</button>
+            </div>
+        </div>
+
+        <div class="extensions">
+            <section class="enabled">
+                <h2>Enabled extensions<span class="count">17</span></h2>
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr><th class="col-name">Name</th><th class="col-version">Version</th><th class="col-id">ID</th><th class="col-description">Description</th><th class="col-permissions">Permissions</th><th class="col-links">Links</th></tr>
+                        </thead>
+                        <tbody>
+                <tr>
+                    <td class="col-name"><a href="https://chromewebstore.google.com/detail/mpbjkejclgfgadiemmefgebjfooflfhl" target="_blank">Buster: Captcha Solver for Humans</a></td>
+                    <td class="col-version">3.4.2</td>
+                    <td class="col-id"><button type="button" class="ext-id" title="Copy ID">mpbjkejclgfgadiemmefgebjfooflfhl</button></td>
+                    <td class="col-description">Save time by asking Buster to solve CAPTCHAs for you.</td>
+                    <td class="col-permissions">declarativeNetRequest, nativeMessaging, notifications, offscreen, scripting, storage, webNavigation, webRequest, &lt;all_urls&gt;</td>
+                    <td class="col-links">
+                        <a class="link-stats" href="https://chrome-stats.com/d/mpbjkejclgfgadiemmefgebjfooflfhl" target="_blank" title="Stats" aria-label="Stats for Buster: Captcha Solver for Humans"><span class="icon icon-stats"></span></a>
+                        <a class="link-security" href="https://crxaminer.tech/scan/mpbjkejclgfgadiemmefgebjfooflfhl" target="_blank" title="Security report" aria-label="Security report for Buster: Captcha Solver for Humans"><span class="icon icon-security"></span></a>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="col-name"><a href="https://chromewebstore.google.com/detail/jdliiagcaloddeneiaofnaifmckpgccd" target="_blank">Capacities Web Extension</a></td>
+                    <td class="col-version">1.5.15</td>
+                    <td class="col-id"><button type="button" class="ext-id" title="Copy ID">jdliiagcaloddeneiaofnaifmckpgccd</button></td>
+                    <td class="col-description">Save website URLs, titles and cover images directly to Capacities.</td>
+                    <td class="col-permissions">cookies, storage, tabs, https://app.capacities.io/*, https://portal.capacities.io/*</td>
+                    <td class="col-links">
+                        <a class="link-stats" href="https://chrome-stats.com/d/jdliiagcaloddeneiaofnaifmckpgccd" target="_blank" title="Stats" aria-label="Stats for Capacities Web Extension"><span class="icon icon-stats"></span></a>
+                        <a class="link-security" href="https://crxaminer.tech/scan/jdliiagcaloddeneiaofnaifmckpgccd" target="_blank" title="Security report" aria-label="Security report for Capacities Web Extension"><span class="icon icon-security"></span></a>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="col-name"><a href="https://chromewebstore.google.com/detail/inomeogfingihgjfjlpeplalcfajhgai" target="_blank">Chrome Remote Desktop</a></td>
+                    <td class="col-version">2.1</td>
+                    <td class="col-id"><button type="button" class="ext-id" title="Copy ID">inomeogfingihgjfjlpeplalcfajhgai</button></td>
+                    <td class="col-description">Chrome Remote Desktop extension</td>
+                    <td class="col-permissions">downloads, nativeMessaging</td>
+                    <td class="col-links">
+                        <a class="link-stats" href="https://chrome-stats.com/d/inomeogfingihgjfjlpeplalcfajhgai" target="_blank" title="Stats" aria-label="Stats for Chrome Remote Desktop"><span class="icon icon-stats"></span></a>
+                        <a class="link-security" href="https://crxaminer.tech/scan/inomeogfingihgjfjlpeplalcfajhgai" target="_blank" title="Security report" aria-label="Security report for Chrome Remote Desktop"><span class="icon icon-security"></span></a>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="col-name"><a href="https://chromewebstore.google.com/detail/ponfpcnoihfmfllpaingbgckeeldkhle" target="_blank">Enhancer for YouTube™</a></td>
+                    <td class="col-version">3.0.19</td>
+                    <td class="col-id"><button type="button" class="ext-id" title="Copy ID">ponfpcnoihfmfllpaingbgckeeldkhle</button></td>
+                    <td class="col-description">Take control of YouTube and boost your user experience!</td>
+                    <td class="col-permissions">storage, *://www.youtube-nocookie.com/*, *://www.youtube.com/*</td>
+                    <td class="col-links">
+                        <a class="link-stats" href="https://chrome-stats.com/d/ponfpcnoihfmfllpaingbgckeeldkhle" target="_blank" title="Stats" aria-label="Stats for Enhancer for YouTube™"><span class="icon icon-stats"></span></a>
+                        <a class="link-security" href="https://crxaminer.tech/scan/ponfpcnoihfmfllpaingbgckeeldkhle" target="_blank" title="Security report" aria-label="Security report for Enhancer for YouTube™"><span class="icon icon-security"></span></a>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="col-name"><a href="https://chromewebstore.google.com/detail/doikmfpjbcjjimnbablebijofdbgfepb" target="_blank">Extension Exporter</a></td>
+                    <td class="col-version">4.1.3</td>
+                    <td class="col-id"><button type="button" class="ext-id" title="Copy ID">doikmfpjbcjjimnbablebijofdbgfepb</button></td>
+                    <td class="col-description">Export name and URL of all installed extensions into an HTML file.</td>
+                    <td class="col-permissions">management</td>
+                    <td class="col-links">
+                        <a class="link-stats" href="https://chrome-stats.com/d/doikmfpjbcjjimnbablebijofdbgfepb" target="_blank" title="Stats" aria-label="Stats for Extension Exporter"><span class="icon icon-stats"></span></a>
+                        <a class="link-security" href="https://crxaminer.tech/scan/doikmfpjbcjjimnbablebijofdbgfepb" target="_blank" title="Security report" aria-label="Security report for Extension Exporter"><span class="icon icon-security"></span></a>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="col-name"><a href="https://chromewebstore.google.com/detail/bnjjngeaknajbdcgpfkgnonkmififhfo" target="_blank">Fake Filler</a></td>
+                    <td class="col-version">4.1.0</td>
+                    <td class="col-id"><button type="button" class="ext-id" title="Copy ID">bnjjngeaknajbdcgpfkgnonkmififhfo</button></td>
+                    <td class="col-description">A form filler that fills all inputs on a page with fake/dummy data.</td>
+                    <td class="col-permissions">activeTab, contextMenus, scripting, storage</td>
+                    <td class="col-links">
+                        <a class="link-stats" href="https://chrome-stats.com/d/bnjjngeaknajbdcgpfkgnonkmififhfo" target="_blank" title="Stats" aria-label="Stats for Fake Filler"><span class="icon icon-stats"></span></a>
+                        <a class="link-security" href="https://crxaminer.tech/scan/bnjjngeaknajbdcgpfkgnonkmififhfo" target="_blank" title="Security report" aria-label="Security report for Fake Filler"><span class="icon icon-security"></span></a>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="col-name"><a href="https://chromewebstore.google.com/detail/mcbpblocgmgfnpjjppndjkmgjaogfceg" target="_blank">Full Page Screenshot &amp; PDF - Screen Capture by FireShot</a></td>
+                    <td class="col-version">2.1.4.26</td>
+                    <td class="col-id"><button type="button" class="ext-id" title="Copy ID">mcbpblocgmgfnpjjppndjkmgjaogfceg</button></td>
+                    <td class="col-description">Trusted screen capture tool since 2010. Save a full page screenshot as PDF or image. Everything stays private. Minimal permissions.</td>
+                    <td class="col-permissions">activeTab, alarms, contextMenus, nativeMessaging, scripting, storage</td>
+                    <td class="col-links">
+                        <a class="link-stats" href="https://chrome-stats.com/d/mcbpblocgmgfnpjjppndjkmgjaogfceg" target="_blank" title="Stats" aria-label="Stats for Full Page Screenshot &amp; PDF - Screen Capture by FireShot"><span class="icon icon-stats"></span></a>
+                        <a class="link-security" href="https://crxaminer.tech/scan/mcbpblocgmgfnpjjppndjkmgjaogfceg" target="_blank" title="Security report" aria-label="Security report for Full Page Screenshot &amp; PDF - Screen Capture by FireShot"><span class="icon icon-security"></span></a>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="col-name"><a href="https://chromewebstore.google.com/detail/ghbmnnjooekpmoecnnnilnnbdlolhkhi" target="_blank">Google Docs Offline</a></td>
+                    <td class="col-version">1.112.1</td>
+                    <td class="col-id"><button type="button" class="ext-id" title="Copy ID">ghbmnnjooekpmoecnnnilnnbdlolhkhi</button></td>
+                    <td class="col-description">Edit, create, and view your documents, spreadsheets, and presentations — all without internet access.</td>
+                    <td class="col-permissions">alarms, offscreen, storage, unlimitedStorage, https://docs.google.com/*, https://drive.google.com/*</td>
+                    <td class="col-links">
+                        <a class="link-stats" href="https://chrome-stats.com/d/ghbmnnjooekpmoecnnnilnnbdlolhkhi" target="_blank" title="Stats" aria-label="Stats for Google Docs Offline"><span class="icon icon-stats"></span></a>
+                        <a class="link-security" href="https://crxaminer.tech/scan/ghbmnnjooekpmoecnnnilnnbdlolhkhi" target="_blank" title="Security report" aria-label="Security report for Google Docs Offline"><span class="icon icon-security"></span></a>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="col-name"><a href="https://chromewebstore.google.com/detail/mclkkofklkfljcocdinagocijmpgbhab" target="_blank">Google Input Tools</a></td>
+                    <td class="col-version">109</td>
+                    <td class="col-id"><button type="button" class="ext-id" title="Copy ID">mclkkofklkfljcocdinagocijmpgbhab</button></td>
+                    <td class="col-description">Input Tools lets you type in the language of your choice.</td>
+                    <td class="col-permissions">offscreen, scripting, storage, tabs, http://*/*, https://*/*</td>
+                    <td class="col-links">
+                        <a class="link-stats" href="https://chrome-stats.com/d/mclkkofklkfljcocdinagocijmpgbhab" target="_blank" title="Stats" aria-label="Stats for Google Input Tools"><span class="icon icon-stats"></span></a>
+                        <a class="link-security" href="https://crxaminer.tech/scan/mclkkofklkfljcocdinagocijmpgbhab" target="_blank" title="Security report" aria-label="Security report for Google Input Tools"><span class="icon icon-security"></span></a>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="col-name"><a href="https://chromewebstore.google.com/detail/edibdbjcniadpccecjdfdjjppcpchdlm" target="_blank">I still don&#39;t care about cookies</a></td>
+                    <td class="col-version">1.1.9</td>
+                    <td class="col-id"><button type="button" class="ext-id" title="Copy ID">edibdbjcniadpccecjdfdjjppcpchdlm</button></td>
+                    <td class="col-description">Community version of the extension `I don&#39;t care about cookies` (no Avast)</td>
+                    <td class="col-permissions">declarativeNetRequestWithHostAccess, notifications, scripting, storage, tabs, webNavigation, webRequest, http://*/*, https://*/*</td>
+                    <td class="col-links">
+                        <a class="link-stats" href="https://chrome-stats.com/d/edibdbjcniadpccecjdfdjjppcpchdlm" target="_blank" title="Stats" aria-label="Stats for I still don&#39;t care about cookies"><span class="icon icon-stats"></span></a>
+                        <a class="link-security" href="https://crxaminer.tech/scan/edibdbjcniadpccecjdfdjjppcpchdlm" target="_blank" title="Security report" aria-label="Security report for I still don&#39;t care about cookies"><span class="icon icon-security"></span></a>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="col-name"><a href="https://chromewebstore.google.com/detail/ejoleppdfgjdndddcjoehopknmlglojp" target="_blank">Mister Download Manager</a></td>
+                    <td class="col-version">0.5.2</td>
+                    <td class="col-id"><button type="button" class="ext-id" title="Copy ID">ejoleppdfgjdndddcjoehopknmlglojp</button></td>
+                    <td class="col-description">Hands downloads from the browser to Mister Download Manager.</td>
+                    <td class="col-permissions">contextMenus, cookies, declarativeNetRequestWithHostAccess, downloads, nativeMessaging, proxy, scripting, storage, webRequest, &lt;all_urls&gt;</td>
+                    <td class="col-links">
+                        <a class="link-stats" href="https://chrome-stats.com/d/ejoleppdfgjdndddcjoehopknmlglojp" target="_blank" title="Stats" aria-label="Stats for Mister Download Manager"><span class="icon icon-stats"></span></a>
+                        <a class="link-security" href="https://crxaminer.tech/scan/ejoleppdfgjdndddcjoehopknmlglojp" target="_blank" title="Security report" aria-label="Security report for Mister Download Manager"><span class="icon icon-security"></span></a>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="col-name"><a href="https://chromewebstore.google.com/detail/hkgfoiooedgoejojocmhlaklaeopbecg" target="_blank">Picture-in-Picture Extension (by Google)</a></td>
+                    <td class="col-version">1.14</td>
+                    <td class="col-id"><button type="button" class="ext-id" title="Copy ID">hkgfoiooedgoejojocmhlaklaeopbecg</button></td>
+                    <td class="col-description">Watch video using Picture-in-Picture</td>
+                    <td class="col-permissions">contextMenus, scripting, storage, &lt;all_urls&gt;</td>
+                    <td class="col-links">
+                        <a class="link-stats" href="https://chrome-stats.com/d/hkgfoiooedgoejojocmhlaklaeopbecg" target="_blank" title="Stats" aria-label="Stats for Picture-in-Picture Extension (by Google)"><span class="icon icon-stats"></span></a>
+                        <a class="link-security" href="https://crxaminer.tech/scan/hkgfoiooedgoejojocmhlaklaeopbecg" target="_blank" title="Security report" aria-label="Security report for Picture-in-Picture Extension (by Google)"><span class="icon icon-security"></span></a>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="col-name"><a href="https://chromewebstore.google.com/detail/ndcooeababalnlpkfedmmbbbgkljhpjf" target="_blank">ScriptCat</a></td>
+                    <td class="col-version">1.5.2</td>
+                    <td class="col-id"><button type="button" class="ext-id" title="Copy ID">ndcooeababalnlpkfedmmbbbgkljhpjf</button></td>
+                    <td class="col-description">A powerful userscript manager that unlocks your browser&#39;s full potential!</td>
+                    <td class="col-permissions">activeTab, alarms, clipboardWrite, contextMenus, cookies, declarativeNetRequest, downloads, notifications, offscreen, scripting, storage, tabs, unlimitedStorage, userScripts, webNavigation, webRequest, &lt;all_urls&gt;</td>
+                    <td class="col-links">
+                        <a class="link-stats" href="https://chrome-stats.com/d/ndcooeababalnlpkfedmmbbbgkljhpjf" target="_blank" title="Stats" aria-label="Stats for ScriptCat"><span class="icon icon-stats"></span></a>
+                        <a class="link-security" href="https://crxaminer.tech/scan/ndcooeababalnlpkfedmmbbbgkljhpjf" target="_blank" title="Security report" aria-label="Security report for ScriptCat"><span class="icon icon-security"></span></a>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="col-name"><a href="https://chromewebstore.google.com/detail/mnjggcdmjocbbbhaepdhchncahnbgone" target="_blank">SponsorBlock for YouTube - Skip Sponsorships</a></td>
+                    <td class="col-version">6.1.6</td>
+                    <td class="col-id"><button type="button" class="ext-id" title="Copy ID">mnjggcdmjocbbbhaepdhchncahnbgone</button></td>
+                    <td class="col-description">Skip sponsorships, subscription begging and more on YouTube videos. Report sponsors on videos you watch to save others&#39; time.</td>
+                    <td class="col-permissions">scripting, storage, unlimitedStorage, https://*.youtube.com/*, https://sponsor.ajay.app/*</td>
+                    <td class="col-links">
+                        <a class="link-stats" href="https://chrome-stats.com/d/mnjggcdmjocbbbhaepdhchncahnbgone" target="_blank" title="Stats" aria-label="Stats for SponsorBlock for YouTube - Skip Sponsorships"><span class="icon icon-stats"></span></a>
+                        <a class="link-security" href="https://crxaminer.tech/scan/mnjggcdmjocbbbhaepdhchncahnbgone" target="_blank" title="Security report" aria-label="Security report for SponsorBlock for YouTube - Skip Sponsorships"><span class="icon icon-security"></span></a>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="col-name"><a href="https://chromewebstore.google.com/detail/bfbmjmiodbnnpllbbbfblcplfjjepjdn" target="_blank">Turn Off the Lights</a></td>
+                    <td class="col-version">4.7.4</td>
+                    <td class="col-id"><button type="button" class="ext-id" title="Copy ID">bfbmjmiodbnnpllbbbfblcplfjjepjdn</button></td>
+                    <td class="col-description">The entire page will be fading to dark, so you can watch the videos as if you were in the cinema. Works for YouTube™ and beyond.</td>
+                    <td class="col-permissions">contextMenus, scripting, storage, tabs, webNavigation, &lt;all_urls&gt;</td>
+                    <td class="col-links">
+                        <a class="link-stats" href="https://chrome-stats.com/d/bfbmjmiodbnnpllbbbfblcplfjjepjdn" target="_blank" title="Stats" aria-label="Stats for Turn Off the Lights"><span class="icon icon-stats"></span></a>
+                        <a class="link-security" href="https://crxaminer.tech/scan/bfbmjmiodbnnpllbbbfblcplfjjepjdn" target="_blank" title="Security report" aria-label="Security report for Turn Off the Lights"><span class="icon icon-security"></span></a>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="col-name"><a href="https://chromewebstore.google.com/detail/ddkjiahejlhfcafbddmgiahcphecmpfh" target="_blank">uBlock Origin Lite</a></td>
+                    <td class="col-version">2026.1124.1811</td>
+                    <td class="col-id"><button type="button" class="ext-id" title="Copy ID">ddkjiahejlhfcafbddmgiahcphecmpfh</button></td>
+                    <td class="col-description">An efficient content blocker. Blocks ads, trackers, miners, and more immediately upon installation.</td>
+                    <td class="col-permissions">activeTab, alarms, declarativeNetRequest, offscreen, scripting, storage, unlimitedStorage, userScripts, &lt;all_urls&gt;</td>
+                    <td class="col-links">
+                        <a class="link-stats" href="https://chrome-stats.com/d/ddkjiahejlhfcafbddmgiahcphecmpfh" target="_blank" title="Stats" aria-label="Stats for uBlock Origin Lite"><span class="icon icon-stats"></span></a>
+                        <a class="link-security" href="https://crxaminer.tech/scan/ddkjiahejlhfcafbddmgiahcphecmpfh" target="_blank" title="Security report" aria-label="Security report for uBlock Origin Lite"><span class="icon icon-security"></span></a>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="col-name"><a href="https://chromewebstore.google.com/detail/nffaoalbilbmmfgbnbgppjihopabppdk" target="_blank">Video Speed Controller</a></td>
+                    <td class="col-version">0.11.2</td>
+                    <td class="col-id"><button type="button" class="ext-id" title="Copy ID">nffaoalbilbmmfgbnbgppjihopabppdk</button></td>
+                    <td class="col-description">Speed up, slow down, advance and rewind HTML5 audio/video with shortcuts</td>
+                    <td class="col-permissions">storage</td>
+                    <td class="col-links">
+                        <a class="link-stats" href="https://chrome-stats.com/d/nffaoalbilbmmfgbnbgppjihopabppdk" target="_blank" title="Stats" aria-label="Stats for Video Speed Controller"><span class="icon icon-stats"></span></a>
+                        <a class="link-security" href="https://crxaminer.tech/scan/nffaoalbilbmmfgbnbgppjihopabppdk" target="_blank" title="Security report" aria-label="Security report for Video Speed Controller"><span class="icon icon-security"></span></a>
+                    </td>
+                </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section class="disabled">
+                <h2>Disabled extensions<span class="count">0</span></h2>
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr><th class="col-name">Name</th><th class="col-version">Version</th><th class="col-id">ID</th><th class="col-description">Description</th><th class="col-permissions">Permissions</th><th class="col-links">Links</th></tr>
+                        </thead>
+                        <tbody>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section class="apps">
+                <h2>Apps<span class="count">0</span></h2>
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr><th class="col-name">Name</th><th class="col-version">Version</th><th class="col-id">ID</th><th class="col-description">Description</th><th class="col-permissions">Permissions</th><th class="col-links">Links</th></tr>
+                        </thead>
+                        <tbody>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section class="themes">
+                <h2>Themes<span class="count">1</span></h2>
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr><th class="col-name">Name</th><th class="col-version">Version</th><th class="col-id">ID</th><th class="col-description">Description</th><th class="col-permissions">Permissions</th><th class="col-links">Links</th></tr>
+                        </thead>
+                        <tbody>
+                <tr>
+                    <td class="col-name"><a href="https://chromewebstore.google.com/detail/iiplegjeipnjdpgkeccfccnahofbckad" target="_blank">Material Dark - MKBHD</a></td>
+                    <td class="col-version">1.2</td>
+                    <td class="col-id"><button type="button" class="ext-id" title="Copy ID">iiplegjeipnjdpgkeccfccnahofbckad</button></td>
+                    <td class="col-description">Suited for your desire of perfection</td>
+                    <td class="col-permissions"></td>
+                    <td class="col-links">
+                        <a class="link-stats" href="https://chrome-stats.com/d/iiplegjeipnjdpgkeccfccnahofbckad" target="_blank" title="Stats" aria-label="Stats for Material Dark - MKBHD"><span class="icon icon-stats"></span></a>
+                        <a class="link-security" href="https://crxaminer.tech/scan/iiplegjeipnjdpgkeccfccnahofbckad" target="_blank" title="Security report" aria-label="Security report for Material Dark - MKBHD"><span class="icon icon-security"></span></a>
+                    </td>
+                </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </div>
+
+        <footer>Created with <a href="https://chromewebstore.google.com/detail/doikmfpjbcjjimnbablebijofdbgfepb" target="_blank">Extension Exporter</a> 4.1.3</footer>
+    </main>
+
+    <!-- Hidden listing data for use by script -->
+    <div id="listingJson" data-json="[{&quot;name&quot;:&quot;Buster: Captcha Solver for Humans&quot;,&quot;version&quot;:&quot;3.4.2&quot;,&quot;id&quot;:&quot;mpbjkejclgfgadiemmefgebjfooflfhl&quot;,&quot;type&quot;:&quot;extension&quot;,&quot;enabled&quot;:true,&quot;store&quot;:&quot;Chrome Web Store&quot;,&quot;description&quot;:&quot;Save time by asking Buster to solve CAPTCHAs for you.&quot;,&quot;permissions&quot;:[&quot;declarativeNetRequest&quot;,&quot;nativeMessaging&quot;,&quot;notifications&quot;,&quot;offscreen&quot;,&quot;scripting&quot;,&quot;storage&quot;,&quot;webNavigation&quot;,&quot;webRequest&quot;,&quot;&lt;all_urls&gt;&quot;],&quot;storeUrl&quot;:&quot;https://chromewebstore.google.com/detail/mpbjkejclgfgadiemmefgebjfooflfhl&quot;,&quot;crxLink&quot;:&quot;https://clients2.google.com/service/update2/crx?response=redirect&amp;prodversion=158.0&amp;acceptformat=crx3&amp;x=id%3Dmpbjkejclgfgadiemmefgebjfooflfhl%26installsource%3Dondemand%26uc&quot;,&quot;statsLink&quot;:&quot;https://chrome-stats.com/d/mpbjkejclgfgadiemmefgebjfooflfhl&quot;,&quot;securityLink&quot;:&quot;https://crxaminer.tech/scan/mpbjkejclgfgadiemmefgebjfooflfhl&quot;},{&quot;name&quot;:&quot;Capacities Web Extension&quot;,&quot;version&quot;:&quot;1.5.15&quot;,&quot;id&quot;:&quot;jdliiagcaloddeneiaofnaifmckpgccd&quot;,&quot;type&quot;:&quot;extension&quot;,&quot;enabled&quot;:true,&quot;store&quot;:&quot;Chrome Web Store&quot;,&quot;description&quot;:&quot;Save website URLs, titles and cover images directly to Capacities.&quot;,&quot;permissions&quot;:[&quot;cookies&quot;,&quot;storage&quot;,&quot;tabs&quot;,&quot;https://app.capacities.io/*&quot;,&quot;https://portal.capacities.io/*&quot;],&quot;storeUrl&quot;:&quot;https://chromewebstore.google.com/detail/jdliiagcaloddeneiaofnaifmckpgccd&quot;,&quot;crxLink&quot;:&quot;https://clients2.google.com/service/update2/crx?response=redirect&amp;prodversion=158.0&amp;acceptformat=crx3&amp;x=id%3Djdliiagcaloddeneiaofnaifmckpgccd%26installsource%3Dondemand%26uc&quot;,&quot;statsLink&quot;:&quot;https://chrome-stats.com/d/jdliiagcaloddeneiaofnaifmckpgccd&quot;,&quot;securityLink&quot;:&quot;https://crxaminer.tech/scan/jdliiagcaloddeneiaofnaifmckpgccd&quot;},{&quot;name&quot;:&quot;Chrome Remote Desktop&quot;,&quot;version&quot;:&quot;2.1&quot;,&quot;id&quot;:&quot;inomeogfingihgjfjlpeplalcfajhgai&quot;,&quot;type&quot;:&quot;extension&quot;,&quot;enabled&quot;:true,&quot;store&quot;:&quot;Chrome Web Store&quot;,&quot;description&quot;:&quot;Chrome Remote Desktop extension&quot;,&quot;permissions&quot;:[&quot;downloads&quot;,&quot;nativeMessaging&quot;],&quot;storeUrl&quot;:&quot;https://chromewebstore.google.com/detail/inomeogfingihgjfjlpeplalcfajhgai&quot;,&quot;crxLink&quot;:&quot;https://clients2.google.com/service/update2/crx?response=redirect&amp;prodversion=158.0&amp;acceptformat=crx3&amp;x=id%3Dinomeogfingihgjfjlpeplalcfajhgai%26installsource%3Dondemand%26uc&quot;,&quot;statsLink&quot;:&quot;https://chrome-stats.com/d/inomeogfingihgjfjlpeplalcfajhgai&quot;,&quot;securityLink&quot;:&quot;https://crxaminer.tech/scan/inomeogfingihgjfjlpeplalcfajhgai&quot;},{&quot;name&quot;:&quot;Enhancer for YouTube™&quot;,&quot;version&quot;:&quot;3.0.19&quot;,&quot;id&quot;:&quot;ponfpcnoihfmfllpaingbgckeeldkhle&quot;,&quot;type&quot;:&quot;extension&quot;,&quot;enabled&quot;:true,&quot;store&quot;:&quot;Chrome Web Store&quot;,&quot;description&quot;:&quot;Take control of YouTube and boost your user experience!&quot;,&quot;permissions&quot;:[&quot;storage&quot;,&quot;*://www.youtube-nocookie.com/*&quot;,&quot;*://www.youtube.com/*&quot;],&quot;storeUrl&quot;:&quot;https://chromewebstore.google.com/detail/ponfpcnoihfmfllpaingbgckeeldkhle&quot;,&quot;crxLink&quot;:&quot;https://clients2.google.com/service/update2/crx?response=redirect&amp;prodversion=158.0&amp;acceptformat=crx3&amp;x=id%3Dponfpcnoihfmfllpaingbgckeeldkhle%26installsource%3Dondemand%26uc&quot;,&quot;statsLink&quot;:&quot;https://chrome-stats.com/d/ponfpcnoihfmfllpaingbgckeeldkhle&quot;,&quot;securityLink&quot;:&quot;https://crxaminer.tech/scan/ponfpcnoihfmfllpaingbgckeeldkhle&quot;},{&quot;name&quot;:&quot;Extension Exporter&quot;,&quot;version&quot;:&quot;4.1.3&quot;,&quot;id&quot;:&quot;doikmfpjbcjjimnbablebijofdbgfepb&quot;,&quot;type&quot;:&quot;extension&quot;,&quot;enabled&quot;:true,&quot;store&quot;:&quot;Chrome Web Store&quot;,&quot;description&quot;:&quot;Export name and URL of all installed extensions into an HTML file.&quot;,&quot;permissions&quot;:[&quot;management&quot;],&quot;storeUrl&quot;:&quot;https://chromewebstore.google.com/detail/doikmfpjbcjjimnbablebijofdbgfepb&quot;,&quot;crxLink&quot;:&quot;https://clients2.google.com/service/update2/crx?response=redirect&amp;prodversion=158.0&amp;acceptformat=crx3&amp;x=id%3Ddoikmfpjbcjjimnbablebijofdbgfepb%26installsource%3Dondemand%26uc&quot;,&quot;statsLink&quot;:&quot;https://chrome-stats.com/d/doikmfpjbcjjimnbablebijofdbgfepb&quot;,&quot;securityLink&quot;:&quot;https://crxaminer.tech/scan/doikmfpjbcjjimnbablebijofdbgfepb&quot;},{&quot;name&quot;:&quot;Fake Filler&quot;,&quot;version&quot;:&quot;4.1.0&quot;,&quot;id&quot;:&quot;bnjjngeaknajbdcgpfkgnonkmififhfo&quot;,&quot;type&quot;:&quot;extension&quot;,&quot;enabled&quot;:true,&quot;store&quot;:&quot;Chrome Web Store&quot;,&quot;description&quot;:&quot;A form filler that fills all inputs on a page with fake/dummy data.&quot;,&quot;permissions&quot;:[&quot;activeTab&quot;,&quot;contextMenus&quot;,&quot;scripting&quot;,&quot;storage&quot;],&quot;storeUrl&quot;:&quot;https://chromewebstore.google.com/detail/bnjjngeaknajbdcgpfkgnonkmififhfo&quot;,&quot;crxLink&quot;:&quot;https://clients2.google.com/service/update2/crx?response=redirect&amp;prodversion=158.0&amp;acceptformat=crx3&amp;x=id%3Dbnjjngeaknajbdcgpfkgnonkmififhfo%26installsource%3Dondemand%26uc&quot;,&quot;statsLink&quot;:&quot;https://chrome-stats.com/d/bnjjngeaknajbdcgpfkgnonkmififhfo&quot;,&quot;securityLink&quot;:&quot;https://crxaminer.tech/scan/bnjjngeaknajbdcgpfkgnonkmififhfo&quot;},{&quot;name&quot;:&quot;Full Page Screenshot &amp; PDF - Screen Capture by FireShot&quot;,&quot;version&quot;:&quot;2.1.4.26&quot;,&quot;id&quot;:&quot;mcbpblocgmgfnpjjppndjkmgjaogfceg&quot;,&quot;type&quot;:&quot;extension&quot;,&quot;enabled&quot;:true,&quot;store&quot;:&quot;Chrome Web Store&quot;,&quot;description&quot;:&quot;Trusted screen capture tool since 2010. Save a full page screenshot as PDF or image. Everything stays private. Minimal permissions.&quot;,&quot;permissions&quot;:[&quot;activeTab&quot;,&quot;alarms&quot;,&quot;contextMenus&quot;,&quot;nativeMessaging&quot;,&quot;scripting&quot;,&quot;storage&quot;],&quot;storeUrl&quot;:&quot;https://chromewebstore.google.com/detail/mcbpblocgmgfnpjjppndjkmgjaogfceg&quot;,&quot;crxLink&quot;:&quot;https://clients2.google.com/service/update2/crx?response=redirect&amp;prodversion=158.0&amp;acceptformat=crx3&amp;x=id%3Dmcbpblocgmgfnpjjppndjkmgjaogfceg%26installsource%3Dondemand%26uc&quot;,&quot;statsLink&quot;:&quot;https://chrome-stats.com/d/mcbpblocgmgfnpjjppndjkmgjaogfceg&quot;,&quot;securityLink&quot;:&quot;https://crxaminer.tech/scan/mcbpblocgmgfnpjjppndjkmgjaogfceg&quot;},{&quot;name&quot;:&quot;Google Docs Offline&quot;,&quot;version&quot;:&quot;1.112.1&quot;,&quot;id&quot;:&quot;ghbmnnjooekpmoecnnnilnnbdlolhkhi&quot;,&quot;type&quot;:&quot;extension&quot;,&quot;enabled&quot;:true,&quot;store&quot;:&quot;Chrome Web Store&quot;,&quot;description&quot;:&quot;Edit, create, and view your documents, spreadsheets, and presentations — all without internet access.&quot;,&quot;permissions&quot;:[&quot;alarms&quot;,&quot;offscreen&quot;,&quot;storage&quot;,&quot;unlimitedStorage&quot;,&quot;https://docs.google.com/*&quot;,&quot;https://drive.google.com/*&quot;],&quot;storeUrl&quot;:&quot;https://chromewebstore.google.com/detail/ghbmnnjooekpmoecnnnilnnbdlolhkhi&quot;,&quot;crxLink&quot;:&quot;https://clients2.google.com/service/update2/crx?response=redirect&amp;prodversion=158.0&amp;acceptformat=crx3&amp;x=id%3Dghbmnnjooekpmoecnnnilnnbdlolhkhi%26installsource%3Dondemand%26uc&quot;,&quot;statsLink&quot;:&quot;https://chrome-stats.com/d/ghbmnnjooekpmoecnnnilnnbdlolhkhi&quot;,&quot;securityLink&quot;:&quot;https://crxaminer.tech/scan/ghbmnnjooekpmoecnnnilnnbdlolhkhi&quot;},{&quot;name&quot;:&quot;Google Input Tools&quot;,&quot;version&quot;:&quot;109&quot;,&quot;id&quot;:&quot;mclkkofklkfljcocdinagocijmpgbhab&quot;,&quot;type&quot;:&quot;extension&quot;,&quot;enabled&quot;:true,&quot;store&quot;:&quot;Chrome Web Store&quot;,&quot;description&quot;:&quot;Input Tools lets you type in the language of your choice.&quot;,&quot;permissions&quot;:[&quot;offscreen&quot;,&quot;scripting&quot;,&quot;storage&quot;,&quot;tabs&quot;,&quot;http://*/*&quot;,&quot;https://*/*&quot;],&quot;storeUrl&quot;:&quot;https://chromewebstore.google.com/detail/mclkkofklkfljcocdinagocijmpgbhab&quot;,&quot;crxLink&quot;:&quot;https://clients2.google.com/service/update2/crx?response=redirect&amp;prodversion=158.0&amp;acceptformat=crx3&amp;x=id%3Dmclkkofklkfljcocdinagocijmpgbhab%26installsource%3Dondemand%26uc&quot;,&quot;statsLink&quot;:&quot;https://chrome-stats.com/d/mclkkofklkfljcocdinagocijmpgbhab&quot;,&quot;securityLink&quot;:&quot;https://crxaminer.tech/scan/mclkkofklkfljcocdinagocijmpgbhab&quot;},{&quot;name&quot;:&quot;I still don&#39;t care about cookies&quot;,&quot;version&quot;:&quot;1.1.9&quot;,&quot;id&quot;:&quot;edibdbjcniadpccecjdfdjjppcpchdlm&quot;,&quot;type&quot;:&quot;extension&quot;,&quot;enabled&quot;:true,&quot;store&quot;:&quot;Chrome Web Store&quot;,&quot;description&quot;:&quot;Community version of the extension `I don&#39;t care about cookies` (no Avast)&quot;,&quot;permissions&quot;:[&quot;declarativeNetRequestWithHostAccess&quot;,&quot;notifications&quot;,&quot;scripting&quot;,&quot;storage&quot;,&quot;tabs&quot;,&quot;webNavigation&quot;,&quot;webRequest&quot;,&quot;http://*/*&quot;,&quot;https://*/*&quot;],&quot;storeUrl&quot;:&quot;https://chromewebstore.google.com/detail/edibdbjcniadpccecjdfdjjppcpchdlm&quot;,&quot;crxLink&quot;:&quot;https://clients2.google.com/service/update2/crx?response=redirect&amp;prodversion=158.0&amp;acceptformat=crx3&amp;x=id%3Dedibdbjcniadpccecjdfdjjppcpchdlm%26installsource%3Dondemand%26uc&quot;,&quot;statsLink&quot;:&quot;https://chrome-stats.com/d/edibdbjcniadpccecjdfdjjppcpchdlm&quot;,&quot;securityLink&quot;:&quot;https://crxaminer.tech/scan/edibdbjcniadpccecjdfdjjppcpchdlm&quot;},{&quot;name&quot;:&quot;Material Dark - MKBHD&quot;,&quot;version&quot;:&quot;1.2&quot;,&quot;id&quot;:&quot;iiplegjeipnjdpgkeccfccnahofbckad&quot;,&quot;type&quot;:&quot;theme&quot;,&quot;enabled&quot;:true,&quot;store&quot;:&quot;Chrome Web Store&quot;,&quot;description&quot;:&quot;Suited for your desire of perfection&quot;,&quot;permissions&quot;:[],&quot;storeUrl&quot;:&quot;https://chromewebstore.google.com/detail/iiplegjeipnjdpgkeccfccnahofbckad&quot;,&quot;crxLink&quot;:&quot;https://clients2.google.com/service/update2/crx?response=redirect&amp;prodversion=158.0&amp;acceptformat=crx3&amp;x=id%3Diiplegjeipnjdpgkeccfccnahofbckad%26installsource%3Dondemand%26uc&quot;,&quot;statsLink&quot;:&quot;https://chrome-stats.com/d/iiplegjeipnjdpgkeccfccnahofbckad&quot;,&quot;securityLink&quot;:&quot;https://crxaminer.tech/scan/iiplegjeipnjdpgkeccfccnahofbckad&quot;},{&quot;name&quot;:&quot;Mister Download Manager&quot;,&quot;version&quot;:&quot;0.5.2&quot;,&quot;id&quot;:&quot;ejoleppdfgjdndddcjoehopknmlglojp&quot;,&quot;type&quot;:&quot;extension&quot;,&quot;enabled&quot;:true,&quot;store&quot;:&quot;Chrome Web Store&quot;,&quot;description&quot;:&quot;Hands downloads from the browser to Mister Download Manager.&quot;,&quot;permissions&quot;:[&quot;contextMenus&quot;,&quot;cookies&quot;,&quot;declarativeNetRequestWithHostAccess&quot;,&quot;downloads&quot;,&quot;nativeMessaging&quot;,&quot;proxy&quot;,&quot;scripting&quot;,&quot;storage&quot;,&quot;webRequest&quot;,&quot;&lt;all_urls&gt;&quot;],&quot;storeUrl&quot;:&quot;https://chromewebstore.google.com/detail/ejoleppdfgjdndddcjoehopknmlglojp&quot;,&quot;crxLink&quot;:&quot;https://clients2.google.com/service/update2/crx?response=redirect&amp;prodversion=158.0&amp;acceptformat=crx3&amp;x=id%3Dejoleppdfgjdndddcjoehopknmlglojp%26installsource%3Dondemand%26uc&quot;,&quot;statsLink&quot;:&quot;https://chrome-stats.com/d/ejoleppdfgjdndddcjoehopknmlglojp&quot;,&quot;securityLink&quot;:&quot;https://crxaminer.tech/scan/ejoleppdfgjdndddcjoehopknmlglojp&quot;},{&quot;name&quot;:&quot;Picture-in-Picture Extension (by Google)&quot;,&quot;version&quot;:&quot;1.14&quot;,&quot;id&quot;:&quot;hkgfoiooedgoejojocmhlaklaeopbecg&quot;,&quot;type&quot;:&quot;extension&quot;,&quot;enabled&quot;:true,&quot;store&quot;:&quot;Chrome Web Store&quot;,&quot;description&quot;:&quot;Watch video using Picture-in-Picture&quot;,&quot;permissions&quot;:[&quot;contextMenus&quot;,&quot;scripting&quot;,&quot;storage&quot;,&quot;&lt;all_urls&gt;&quot;],&quot;storeUrl&quot;:&quot;https://chromewebstore.google.com/detail/hkgfoiooedgoejojocmhlaklaeopbecg&quot;,&quot;crxLink&quot;:&quot;https://clients2.google.com/service/update2/crx?response=redirect&amp;prodversion=158.0&amp;acceptformat=crx3&amp;x=id%3Dhkgfoiooedgoejojocmhlaklaeopbecg%26installsource%3Dondemand%26uc&quot;,&quot;statsLink&quot;:&quot;https://chrome-stats.com/d/hkgfoiooedgoejojocmhlaklaeopbecg&quot;,&quot;securityLink&quot;:&quot;https://crxaminer.tech/scan/hkgfoiooedgoejojocmhlaklaeopbecg&quot;},{&quot;name&quot;:&quot;ScriptCat&quot;,&quot;version&quot;:&quot;1.5.2&quot;,&quot;id&quot;:&quot;ndcooeababalnlpkfedmmbbbgkljhpjf&quot;,&quot;type&quot;:&quot;extension&quot;,&quot;enabled&quot;:true,&quot;store&quot;:&quot;Chrome Web Store&quot;,&quot;description&quot;:&quot;A powerful userscript manager that unlocks your browser&#39;s full potential!&quot;,&quot;permissions&quot;:[&quot;activeTab&quot;,&quot;alarms&quot;,&quot;clipboardWrite&quot;,&quot;contextMenus&quot;,&quot;cookies&quot;,&quot;declarativeNetRequest&quot;,&quot;downloads&quot;,&quot;notifications&quot;,&quot;offscreen&quot;,&quot;scripting&quot;,&quot;storage&quot;,&quot;tabs&quot;,&quot;unlimitedStorage&quot;,&quot;userScripts&quot;,&quot;webNavigation&quot;,&quot;webRequest&quot;,&quot;&lt;all_urls&gt;&quot;],&quot;storeUrl&quot;:&quot;https://chromewebstore.google.com/detail/ndcooeababalnlpkfedmmbbbgkljhpjf&quot;,&quot;crxLink&quot;:&quot;https://clients2.google.com/service/update2/crx?response=redirect&amp;prodversion=158.0&amp;acceptformat=crx3&amp;x=id%3Dndcooeababalnlpkfedmmbbbgkljhpjf%26installsource%3Dondemand%26uc&quot;,&quot;statsLink&quot;:&quot;https://chrome-stats.com/d/ndcooeababalnlpkfedmmbbbgkljhpjf&quot;,&quot;securityLink&quot;:&quot;https://crxaminer.tech/scan/ndcooeababalnlpkfedmmbbbgkljhpjf&quot;},{&quot;name&quot;:&quot;SponsorBlock for YouTube - Skip Sponsorships&quot;,&quot;version&quot;:&quot;6.1.6&quot;,&quot;id&quot;:&quot;mnjggcdmjocbbbhaepdhchncahnbgone&quot;,&quot;type&quot;:&quot;extension&quot;,&quot;enabled&quot;:true,&quot;store&quot;:&quot;Chrome Web Store&quot;,&quot;description&quot;:&quot;Skip sponsorships, subscription begging and more on YouTube videos. Report sponsors on videos you watch to save others&#39; time.&quot;,&quot;permissions&quot;:[&quot;scripting&quot;,&quot;storage&quot;,&quot;unlimitedStorage&quot;,&quot;https://*.youtube.com/*&quot;,&quot;https://sponsor.ajay.app/*&quot;],&quot;storeUrl&quot;:&quot;https://chromewebstore.google.com/detail/mnjggcdmjocbbbhaepdhchncahnbgone&quot;,&quot;crxLink&quot;:&quot;https://clients2.google.com/service/update2/crx?response=redirect&amp;prodversion=158.0&amp;acceptformat=crx3&amp;x=id%3Dmnjggcdmjocbbbhaepdhchncahnbgone%26installsource%3Dondemand%26uc&quot;,&quot;statsLink&quot;:&quot;https://chrome-stats.com/d/mnjggcdmjocbbbhaepdhchncahnbgone&quot;,&quot;securityLink&quot;:&quot;https://crxaminer.tech/scan/mnjggcdmjocbbbhaepdhchncahnbgone&quot;},{&quot;name&quot;:&quot;Turn Off the Lights&quot;,&quot;version&quot;:&quot;4.7.4&quot;,&quot;id&quot;:&quot;bfbmjmiodbnnpllbbbfblcplfjjepjdn&quot;,&quot;type&quot;:&quot;extension&quot;,&quot;enabled&quot;:true,&quot;store&quot;:&quot;Chrome Web Store&quot;,&quot;description&quot;:&quot;The entire page will be fading to dark, so you can watch the videos as if you were in the cinema. Works for YouTube™ and beyond.&quot;,&quot;permissions&quot;:[&quot;contextMenus&quot;,&quot;scripting&quot;,&quot;storage&quot;,&quot;tabs&quot;,&quot;webNavigation&quot;,&quot;&lt;all_urls&gt;&quot;],&quot;storeUrl&quot;:&quot;https://chromewebstore.google.com/detail/bfbmjmiodbnnpllbbbfblcplfjjepjdn&quot;,&quot;crxLink&quot;:&quot;https://clients2.google.com/service/update2/crx?response=redirect&amp;prodversion=158.0&amp;acceptformat=crx3&amp;x=id%3Dbfbmjmiodbnnpllbbbfblcplfjjepjdn%26installsource%3Dondemand%26uc&quot;,&quot;statsLink&quot;:&quot;https://chrome-stats.com/d/bfbmjmiodbnnpllbbbfblcplfjjepjdn&quot;,&quot;securityLink&quot;:&quot;https://crxaminer.tech/scan/bfbmjmiodbnnpllbbbfblcplfjjepjdn&quot;},{&quot;name&quot;:&quot;uBlock Origin Lite&quot;,&quot;version&quot;:&quot;2026.1124.1811&quot;,&quot;id&quot;:&quot;ddkjiahejlhfcafbddmgiahcphecmpfh&quot;,&quot;type&quot;:&quot;extension&quot;,&quot;enabled&quot;:true,&quot;store&quot;:&quot;Chrome Web Store&quot;,&quot;description&quot;:&quot;An efficient content blocker. Blocks ads, trackers, miners, and more immediately upon installation.&quot;,&quot;permissions&quot;:[&quot;activeTab&quot;,&quot;alarms&quot;,&quot;declarativeNetRequest&quot;,&quot;offscreen&quot;,&quot;scripting&quot;,&quot;storage&quot;,&quot;unlimitedStorage&quot;,&quot;userScripts&quot;,&quot;&lt;all_urls&gt;&quot;],&quot;storeUrl&quot;:&quot;https://chromewebstore.google.com/detail/ddkjiahejlhfcafbddmgiahcphecmpfh&quot;,&quot;crxLink&quot;:&quot;https://clients2.google.com/service/update2/crx?response=redirect&amp;prodversion=158.0&amp;acceptformat=crx3&amp;x=id%3Dddkjiahejlhfcafbddmgiahcphecmpfh%26installsource%3Dondemand%26uc&quot;,&quot;statsLink&quot;:&quot;https://chrome-stats.com/d/ddkjiahejlhfcafbddmgiahcphecmpfh&quot;,&quot;securityLink&quot;:&quot;https://crxaminer.tech/scan/ddkjiahejlhfcafbddmgiahcphecmpfh&quot;},{&quot;name&quot;:&quot;Video Speed Controller&quot;,&quot;version&quot;:&quot;0.11.2&quot;,&quot;id&quot;:&quot;nffaoalbilbmmfgbnbgppjihopabppdk&quot;,&quot;type&quot;:&quot;extension&quot;,&quot;enabled&quot;:true,&quot;store&quot;:&quot;Chrome Web Store&quot;,&quot;description&quot;:&quot;Speed up, slow down, advance and rewind HTML5 audio/video with shortcuts&quot;,&quot;permissions&quot;:[&quot;storage&quot;],&quot;storeUrl&quot;:&quot;https://chromewebstore.google.com/detail/nffaoalbilbmmfgbnbgppjihopabppdk&quot;,&quot;crxLink&quot;:&quot;https://clients2.google.com/service/update2/crx?response=redirect&amp;prodversion=158.0&amp;acceptformat=crx3&amp;x=id%3Dnffaoalbilbmmfgbnbgppjihopabppdk%26installsource%3Dondemand%26uc&quot;,&quot;statsLink&quot;:&quot;https://chrome-stats.com/d/nffaoalbilbmmfgbnbgppjihopabppdk&quot;,&quot;securityLink&quot;:&quot;https://crxaminer.tech/scan/nffaoalbilbmmfgbnbgppjihopabppdk&quot;}]" hidden></div>
+    <div id="listingCsv" data-csv="﻿&quot;Name&quot;,&quot;Version&quot;,&quot;ID&quot;,&quot;Type&quot;,&quot;Enabled&quot;,&quot;Store&quot;,&quot;Description&quot;,&quot;Permissions&quot;,&quot;Store URL&quot;,&quot;CRX Link&quot;,&quot;Stats Link&quot;,&quot;Security Report&quot;&#13;
+&quot;Buster: Captcha Solver for Humans&quot;,&quot;3.4.2&quot;,&quot;mpbjkejclgfgadiemmefgebjfooflfhl&quot;,&quot;extension&quot;,&quot;true&quot;,&quot;Chrome Web Store&quot;,&quot;Save time by asking Buster to solve CAPTCHAs for you.&quot;,&quot;declarativeNetRequest, nativeMessaging, notifications, offscreen, scripting, storage, webNavigation, webRequest, &lt;all_urls&gt;&quot;,&quot;https://chromewebstore.google.com/detail/mpbjkejclgfgadiemmefgebjfooflfhl&quot;,&quot;https://clients2.google.com/service/update2/crx?response=redirect&amp;prodversion=158.0&amp;acceptformat=crx3&amp;x=id%3Dmpbjkejclgfgadiemmefgebjfooflfhl%26installsource%3Dondemand%26uc&quot;,&quot;https://chrome-stats.com/d/mpbjkejclgfgadiemmefgebjfooflfhl&quot;,&quot;https://crxaminer.tech/scan/mpbjkejclgfgadiemmefgebjfooflfhl&quot;&#13;
+&quot;Capacities Web Extension&quot;,&quot;1.5.15&quot;,&quot;jdliiagcaloddeneiaofnaifmckpgccd&quot;,&quot;extension&quot;,&quot;true&quot;,&quot;Chrome Web Store&quot;,&quot;Save website URLs, titles and cover images directly to Capacities.&quot;,&quot;cookies, storage, tabs, https://app.capacities.io/*, https://portal.capacities.io/*&quot;,&quot;https://chromewebstore.google.com/detail/jdliiagcaloddeneiaofnaifmckpgccd&quot;,&quot;https://clients2.google.com/service/update2/crx?response=redirect&amp;prodversion=158.0&amp;acceptformat=crx3&amp;x=id%3Djdliiagcaloddeneiaofnaifmckpgccd%26installsource%3Dondemand%26uc&quot;,&quot;https://chrome-stats.com/d/jdliiagcaloddeneiaofnaifmckpgccd&quot;,&quot;https://crxaminer.tech/scan/jdliiagcaloddeneiaofnaifmckpgccd&quot;&#13;
+&quot;Chrome Remote Desktop&quot;,&quot;2.1&quot;,&quot;inomeogfingihgjfjlpeplalcfajhgai&quot;,&quot;extension&quot;,&quot;true&quot;,&quot;Chrome Web Store&quot;,&quot;Chrome Remote Desktop extension&quot;,&quot;downloads, nativeMessaging&quot;,&quot;https://chromewebstore.google.com/detail/inomeogfingihgjfjlpeplalcfajhgai&quot;,&quot;https://clients2.google.com/service/update2/crx?response=redirect&amp;prodversion=158.0&amp;acceptformat=crx3&amp;x=id%3Dinomeogfingihgjfjlpeplalcfajhgai%26installsource%3Dondemand%26uc&quot;,&quot;https://chrome-stats.com/d/inomeogfingihgjfjlpeplalcfajhgai&quot;,&quot;https://crxaminer.tech/scan/inomeogfingihgjfjlpeplalcfajhgai&quot;&#13;
+&quot;Enhancer for YouTube™&quot;,&quot;3.0.19&quot;,&quot;ponfpcnoihfmfllpaingbgckeeldkhle&quot;,&quot;extension&quot;,&quot;true&quot;,&quot;Chrome Web Store&quot;,&quot;Take control of YouTube and boost your user experience!&quot;,&quot;storage, *://www.youtube-nocookie.com/*, *://www.youtube.com/*&quot;,&quot;https://chromewebstore.google.com/detail/ponfpcnoihfmfllpaingbgckeeldkhle&quot;,&quot;https://clients2.google.com/service/update2/crx?response=redirect&amp;prodversion=158.0&amp;acceptformat=crx3&amp;x=id%3Dponfpcnoihfmfllpaingbgckeeldkhle%26installsource%3Dondemand%26uc&quot;,&quot;https://chrome-stats.com/d/ponfpcnoihfmfllpaingbgckeeldkhle&quot;,&quot;https://crxaminer.tech/scan/ponfpcnoihfmfllpaingbgckeeldkhle&quot;&#13;
+&quot;Extension Exporter&quot;,&quot;4.1.3&quot;,&quot;doikmfpjbcjjimnbablebijofdbgfepb&quot;,&quot;extension&quot;,&quot;true&quot;,&quot;Chrome Web Store&quot;,&quot;Export name and URL of all installed extensions into an HTML file.&quot;,&quot;management&quot;,&quot;https://chromewebstore.google.com/detail/doikmfpjbcjjimnbablebijofdbgfepb&quot;,&quot;https://clients2.google.com/service/update2/crx?response=redirect&amp;prodversion=158.0&amp;acceptformat=crx3&amp;x=id%3Ddoikmfpjbcjjimnbablebijofdbgfepb%26installsource%3Dondemand%26uc&quot;,&quot;https://chrome-stats.com/d/doikmfpjbcjjimnbablebijofdbgfepb&quot;,&quot;https://crxaminer.tech/scan/doikmfpjbcjjimnbablebijofdbgfepb&quot;&#13;
+&quot;Fake Filler&quot;,&quot;4.1.0&quot;,&quot;bnjjngeaknajbdcgpfkgnonkmififhfo&quot;,&quot;extension&quot;,&quot;true&quot;,&quot;Chrome Web Store&quot;,&quot;A form filler that fills all inputs on a page with fake/dummy data.&quot;,&quot;activeTab, contextMenus, scripting, storage&quot;,&quot;https://chromewebstore.google.com/detail/bnjjngeaknajbdcgpfkgnonkmififhfo&quot;,&quot;https://clients2.google.com/service/update2/crx?response=redirect&amp;prodversion=158.0&amp;acceptformat=crx3&amp;x=id%3Dbnjjngeaknajbdcgpfkgnonkmififhfo%26installsource%3Dondemand%26uc&quot;,&quot;https://chrome-stats.com/d/bnjjngeaknajbdcgpfkgnonkmififhfo&quot;,&quot;https://crxaminer.tech/scan/bnjjngeaknajbdcgpfkgnonkmififhfo&quot;&#13;
+&quot;Full Page Screenshot &amp; PDF - Screen Capture by FireShot&quot;,&quot;2.1.4.26&quot;,&quot;mcbpblocgmgfnpjjppndjkmgjaogfceg&quot;,&quot;extension&quot;,&quot;true&quot;,&quot;Chrome Web Store&quot;,&quot;Trusted screen capture tool since 2010. Save a full page screenshot as PDF or image. Everything stays private. Minimal permissions.&quot;,&quot;activeTab, alarms, contextMenus, nativeMessaging, scripting, storage&quot;,&quot;https://chromewebstore.google.com/detail/mcbpblocgmgfnpjjppndjkmgjaogfceg&quot;,&quot;https://clients2.google.com/service/update2/crx?response=redirect&amp;prodversion=158.0&amp;acceptformat=crx3&amp;x=id%3Dmcbpblocgmgfnpjjppndjkmgjaogfceg%26installsource%3Dondemand%26uc&quot;,&quot;https://chrome-stats.com/d/mcbpblocgmgfnpjjppndjkmgjaogfceg&quot;,&quot;https://crxaminer.tech/scan/mcbpblocgmgfnpjjppndjkmgjaogfceg&quot;&#13;
+&quot;Google Docs Offline&quot;,&quot;1.112.1&quot;,&quot;ghbmnnjooekpmoecnnnilnnbdlolhkhi&quot;,&quot;extension&quot;,&quot;true&quot;,&quot;Chrome Web Store&quot;,&quot;Edit, create, and view your documents, spreadsheets, and presentations — all without internet access.&quot;,&quot;alarms, offscreen, storage, unlimitedStorage, https://docs.google.com/*, https://drive.google.com/*&quot;,&quot;https://chromewebstore.google.com/detail/ghbmnnjooekpmoecnnnilnnbdlolhkhi&quot;,&quot;https://clients2.google.com/service/update2/crx?response=redirect&amp;prodversion=158.0&amp;acceptformat=crx3&amp;x=id%3Dghbmnnjooekpmoecnnnilnnbdlolhkhi%26installsource%3Dondemand%26uc&quot;,&quot;https://chrome-stats.com/d/ghbmnnjooekpmoecnnnilnnbdlolhkhi&quot;,&quot;https://crxaminer.tech/scan/ghbmnnjooekpmoecnnnilnnbdlolhkhi&quot;&#13;
+&quot;Google Input Tools&quot;,&quot;109&quot;,&quot;mclkkofklkfljcocdinagocijmpgbhab&quot;,&quot;extension&quot;,&quot;true&quot;,&quot;Chrome Web Store&quot;,&quot;Input Tools lets you type in the language of your choice.&quot;,&quot;offscreen, scripting, storage, tabs, http://*/*, https://*/*&quot;,&quot;https://chromewebstore.google.com/detail/mclkkofklkfljcocdinagocijmpgbhab&quot;,&quot;https://clients2.google.com/service/update2/crx?response=redirect&amp;prodversion=158.0&amp;acceptformat=crx3&amp;x=id%3Dmclkkofklkfljcocdinagocijmpgbhab%26installsource%3Dondemand%26uc&quot;,&quot;https://chrome-stats.com/d/mclkkofklkfljcocdinagocijmpgbhab&quot;,&quot;https://crxaminer.tech/scan/mclkkofklkfljcocdinagocijmpgbhab&quot;&#13;
+&quot;I still don&#39;t care about cookies&quot;,&quot;1.1.9&quot;,&quot;edibdbjcniadpccecjdfdjjppcpchdlm&quot;,&quot;extension&quot;,&quot;true&quot;,&quot;Chrome Web Store&quot;,&quot;Community version of the extension `I don&#39;t care about cookies` (no Avast)&quot;,&quot;declarativeNetRequestWithHostAccess, notifications, scripting, storage, tabs, webNavigation, webRequest, http://*/*, https://*/*&quot;,&quot;https://chromewebstore.google.com/detail/edibdbjcniadpccecjdfdjjppcpchdlm&quot;,&quot;https://clients2.google.com/service/update2/crx?response=redirect&amp;prodversion=158.0&amp;acceptformat=crx3&amp;x=id%3Dedibdbjcniadpccecjdfdjjppcpchdlm%26installsource%3Dondemand%26uc&quot;,&quot;https://chrome-stats.com/d/edibdbjcniadpccecjdfdjjppcpchdlm&quot;,&quot;https://crxaminer.tech/scan/edibdbjcniadpccecjdfdjjppcpchdlm&quot;&#13;
+&quot;Material Dark - MKBHD&quot;,&quot;1.2&quot;,&quot;iiplegjeipnjdpgkeccfccnahofbckad&quot;,&quot;theme&quot;,&quot;true&quot;,&quot;Chrome Web Store&quot;,&quot;Suited for your desire of perfection&quot;,&quot;&quot;,&quot;https://chromewebstore.google.com/detail/iiplegjeipnjdpgkeccfccnahofbckad&quot;,&quot;https://clients2.google.com/service/update2/crx?response=redirect&amp;prodversion=158.0&amp;acceptformat=crx3&amp;x=id%3Diiplegjeipnjdpgkeccfccnahofbckad%26installsource%3Dondemand%26uc&quot;,&quot;https://chrome-stats.com/d/iiplegjeipnjdpgkeccfccnahofbckad&quot;,&quot;https://crxaminer.tech/scan/iiplegjeipnjdpgkeccfccnahofbckad&quot;&#13;
+&quot;Mister Download Manager&quot;,&quot;0.5.2&quot;,&quot;ejoleppdfgjdndddcjoehopknmlglojp&quot;,&quot;extension&quot;,&quot;true&quot;,&quot;Chrome Web Store&quot;,&quot;Hands downloads from the browser to Mister Download Manager.&quot;,&quot;contextMenus, cookies, declarativeNetRequestWithHostAccess, downloads, nativeMessaging, proxy, scripting, storage, webRequest, &lt;all_urls&gt;&quot;,&quot;https://chromewebstore.google.com/detail/ejoleppdfgjdndddcjoehopknmlglojp&quot;,&quot;https://clients2.google.com/service/update2/crx?response=redirect&amp;prodversion=158.0&amp;acceptformat=crx3&amp;x=id%3Dejoleppdfgjdndddcjoehopknmlglojp%26installsource%3Dondemand%26uc&quot;,&quot;https://chrome-stats.com/d/ejoleppdfgjdndddcjoehopknmlglojp&quot;,&quot;https://crxaminer.tech/scan/ejoleppdfgjdndddcjoehopknmlglojp&quot;&#13;
+&quot;Picture-in-Picture Extension (by Google)&quot;,&quot;1.14&quot;,&quot;hkgfoiooedgoejojocmhlaklaeopbecg&quot;,&quot;extension&quot;,&quot;true&quot;,&quot;Chrome Web Store&quot;,&quot;Watch video using Picture-in-Picture&quot;,&quot;contextMenus, scripting, storage, &lt;all_urls&gt;&quot;,&quot;https://chromewebstore.google.com/detail/hkgfoiooedgoejojocmhlaklaeopbecg&quot;,&quot;https://clients2.google.com/service/update2/crx?response=redirect&amp;prodversion=158.0&amp;acceptformat=crx3&amp;x=id%3Dhkgfoiooedgoejojocmhlaklaeopbecg%26installsource%3Dondemand%26uc&quot;,&quot;https://chrome-stats.com/d/hkgfoiooedgoejojocmhlaklaeopbecg&quot;,&quot;https://crxaminer.tech/scan/hkgfoiooedgoejojocmhlaklaeopbecg&quot;&#13;
+&quot;ScriptCat&quot;,&quot;1.5.2&quot;,&quot;ndcooeababalnlpkfedmmbbbgkljhpjf&quot;,&quot;extension&quot;,&quot;true&quot;,&quot;Chrome Web Store&quot;,&quot;A powerful userscript manager that unlocks your browser&#39;s full potential!&quot;,&quot;activeTab, alarms, clipboardWrite, contextMenus, cookies, declarativeNetRequest, downloads, notifications, offscreen, scripting, storage, tabs, unlimitedStorage, userScripts, webNavigation, webRequest, &lt;all_urls&gt;&quot;,&quot;https://chromewebstore.google.com/detail/ndcooeababalnlpkfedmmbbbgkljhpjf&quot;,&quot;https://clients2.google.com/service/update2/crx?response=redirect&amp;prodversion=158.0&amp;acceptformat=crx3&amp;x=id%3Dndcooeababalnlpkfedmmbbbgkljhpjf%26installsource%3Dondemand%26uc&quot;,&quot;https://chrome-stats.com/d/ndcooeababalnlpkfedmmbbbgkljhpjf&quot;,&quot;https://crxaminer.tech/scan/ndcooeababalnlpkfedmmbbbgkljhpjf&quot;&#13;
+&quot;SponsorBlock for YouTube - Skip Sponsorships&quot;,&quot;6.1.6&quot;,&quot;mnjggcdmjocbbbhaepdhchncahnbgone&quot;,&quot;extension&quot;,&quot;true&quot;,&quot;Chrome Web Store&quot;,&quot;Skip sponsorships, subscription begging and more on YouTube videos. Report sponsors on videos you watch to save others&#39; time.&quot;,&quot;scripting, storage, unlimitedStorage, https://*.youtube.com/*, https://sponsor.ajay.app/*&quot;,&quot;https://chromewebstore.google.com/detail/mnjggcdmjocbbbhaepdhchncahnbgone&quot;,&quot;https://clients2.google.com/service/update2/crx?response=redirect&amp;prodversion=158.0&amp;acceptformat=crx3&amp;x=id%3Dmnjggcdmjocbbbhaepdhchncahnbgone%26installsource%3Dondemand%26uc&quot;,&quot;https://chrome-stats.com/d/mnjggcdmjocbbbhaepdhchncahnbgone&quot;,&quot;https://crxaminer.tech/scan/mnjggcdmjocbbbhaepdhchncahnbgone&quot;&#13;
+&quot;Turn Off the Lights&quot;,&quot;4.7.4&quot;,&quot;bfbmjmiodbnnpllbbbfblcplfjjepjdn&quot;,&quot;extension&quot;,&quot;true&quot;,&quot;Chrome Web Store&quot;,&quot;The entire page will be fading to dark, so you can watch the videos as if you were in the cinema. Works for YouTube™ and beyond.&quot;,&quot;contextMenus, scripting, storage, tabs, webNavigation, &lt;all_urls&gt;&quot;,&quot;https://chromewebstore.google.com/detail/bfbmjmiodbnnpllbbbfblcplfjjepjdn&quot;,&quot;https://clients2.google.com/service/update2/crx?response=redirect&amp;prodversion=158.0&amp;acceptformat=crx3&amp;x=id%3Dbfbmjmiodbnnpllbbbfblcplfjjepjdn%26installsource%3Dondemand%26uc&quot;,&quot;https://chrome-stats.com/d/bfbmjmiodbnnpllbbbfblcplfjjepjdn&quot;,&quot;https://crxaminer.tech/scan/bfbmjmiodbnnpllbbbfblcplfjjepjdn&quot;&#13;
+&quot;uBlock Origin Lite&quot;,&quot;2026.1124.1811&quot;,&quot;ddkjiahejlhfcafbddmgiahcphecmpfh&quot;,&quot;extension&quot;,&quot;true&quot;,&quot;Chrome Web Store&quot;,&quot;An efficient content blocker. Blocks ads, trackers, miners, and more immediately upon installation.&quot;,&quot;activeTab, alarms, declarativeNetRequest, offscreen, scripting, storage, unlimitedStorage, userScripts, &lt;all_urls&gt;&quot;,&quot;https://chromewebstore.google.com/detail/ddkjiahejlhfcafbddmgiahcphecmpfh&quot;,&quot;https://clients2.google.com/service/update2/crx?response=redirect&amp;prodversion=158.0&amp;acceptformat=crx3&amp;x=id%3Dddkjiahejlhfcafbddmgiahcphecmpfh%26installsource%3Dondemand%26uc&quot;,&quot;https://chrome-stats.com/d/ddkjiahejlhfcafbddmgiahcphecmpfh&quot;,&quot;https://crxaminer.tech/scan/ddkjiahejlhfcafbddmgiahcphecmpfh&quot;&#13;
+&quot;Video Speed Controller&quot;,&quot;0.11.2&quot;,&quot;nffaoalbilbmmfgbnbgppjihopabppdk&quot;,&quot;extension&quot;,&quot;true&quot;,&quot;Chrome Web Store&quot;,&quot;Speed up, slow down, advance and rewind HTML5 audio/video with shortcuts&quot;,&quot;storage&quot;,&quot;https://chromewebstore.google.com/detail/nffaoalbilbmmfgbnbgppjihopabppdk&quot;,&quot;https://clients2.google.com/service/update2/crx?response=redirect&amp;prodversion=158.0&amp;acceptformat=crx3&amp;x=id%3Dnffaoalbilbmmfgbnbgppjihopabppdk%26installsource%3Dondemand%26uc&quot;,&quot;https://chrome-stats.com/d/nffaoalbilbmmfgbnbgppjihopabppdk&quot;,&quot;https://crxaminer.tech/scan/nffaoalbilbmmfgbnbgppjihopabppdk&quot;" hidden></div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const listing = JSON.parse(document.getElementById('listingJson').getAttribute('data-json'));
+
+            const isShown = (className) => document.body.classList.contains(className);
+
+            // Popups reuse this page's stylesheet so they match the theme
+            const baseStyle = document.querySelector('style').outerHTML;
+
+            // Toggles, with their pressed state kept in sync for styling and screen readers
+            const bindToggle = (buttonId, className) => {
+                const button = document.getElementById(buttonId);
+                button.addEventListener('click', () => button.setAttribute('aria-pressed', document.body.classList.toggle(className)));
+            };
+            bindToggle('toggleIds', 'show-ids');
+            bindToggle('togglePermissions', 'show-permissions');
+            bindToggle('toggleStats', 'show-stats-icons');
+            bindToggle('toggleSecurity', 'show-security-icons');
+
+            // Click an extension ID to copy it
+            document.addEventListener('click', function (event) {
+                const idElement = event.target.closest('.ext-id');
+                if (!idElement) return;
+                navigator.clipboard.writeText(idElement.textContent).then(function () {
+                    idElement.classList.add('copied');
+                    setTimeout(() => idElement.classList.remove('copied'), 1500);
+                });
+            });
+
+            // Save a file next to the export
+            const saveFile = (content, extension, type) => {
+                const a = document.createElement('a');
+                a.href = URL.createObjectURL(new Blob([content], { type }));
+                a.download = `Extension Export 2026-11-28 12-30-26.${extension}`;
+                a.click();
+            };
+
+            // Download JSON or CSV
+            document.getElementById('downloadJson').addEventListener('click', () => saveFile(JSON.stringify(listing, null, 2), 'json', 'application/json'));
+            document.getElementById('downloadCsv').addEventListener('click', () => saveFile(document.getElementById('listingCsv').getAttribute('data-csv'), 'csv', 'text/csv'));
+
+            // Popup window size and position (70% of the screen unless a width is given)
+            const popupFeatures = (width = screen.width * 0.7) => {
+                const height = screen.height * 0.7;
+                return `width=${width},height=${height},left=${(screen.width - width) / 2},top=${(screen.height - height) / 2}`;
+            };
+
+            // Open a themed popup window
+            const openPopup = (title, extraStyle, body, width) => {
+                const popup = window.open('', '_blank', popupFeatures(width));
+                popup.document.write(`<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><title>${title}</title>${baseStyle}<style>${extraStyle}</style></head><body><main class="page">${body}</main></body></html>`);
+                popup.document.close();
+            };
+
+            // Open text in a popup as a real plain text document, so there is no formatting and nothing to escape
+            const openText = (text) => window.open(URL.createObjectURL(new Blob([text], { type: 'text/plain;charset=utf-8' })), '_blank', popupFeatures());
+
+            // AI prompt: instructions plus a compact list an AI can look up by ID
+            document.getElementById('copyAiPrompt').addEventListener('click', function () {
+                const button = this;
+                const group = (title, items) => items.length ? `\n${title}:\n${items.map((e) => `- ${e.name} ${e.version} (ID: ${e.id}${e.store ? ', ' + e.store : ', not from a store'})\n  Permissions: ${e.permissions.join(', ') || 'none'}`).join('\n')}\n` : '';
+                const isApp = (e) => e.type.endsWith('app');
+                const prompt = `I exported the list of extensions installed in Chrome with Extension Exporter. Do you see any extensions that could be a cause for concern on security or privacy?\n\n`
+                    + `Review each one: what it does, who publishes it, and any known concerns such as a change of ownership, abandonment, data collection, or past malware reports. Use the extension ID to look it up in its store when you can. If you cannot identify an extension, say so instead of guessing.\n\n`
+                    + `Each extension's permissions are listed. Flag any that ask for more access than they need for what they do, such as access to all websites.\n\n`
+                    + `Find the date each store extension was last updated in its store:\n`
+                    + `- Chrome Web Store: the "Updated" date on https://chromewebstore.google.com/detail/<ID>\n`
+                    + `- Edge Add-ons: "lastUpdateDate" from https://microsoftedge.microsoft.com/addons/getproductdetailsbycrxid/<ID>, a Unix timestamp in seconds. Convert it to my time zone, ${Intl.DateTimeFormat().resolvedOptions().timeZone}.\n`
+                    + `Show dates as YYYY-MM-DD. If you cannot fetch the date, write "Unknown" instead of guessing.\n\n`
+                    + `Also check for:\n`
+                    + `- Outdated or dead extensions: not updated in its store for over two years, far behind the latest release, removed from the store, or still built on Manifest V2, which browsers are phasing out.\n`
+                    + `- Overlap: extensions that do the same job (for example, two ad blockers), which can conflict or slow the browser.\n\n`
+                    + `Format the answer in Markdown as:\n`
+                    + `1. A table with the columns Name, Publisher, Last updated, Risk, and Why. Mark risk with an emoji followed by the word: "\u{1F7E2} Low risk", "\u{1F7E1} Medium risk", "\u{1F534} High risk", or "⚪ Unknown risk". Keep Why to one short phrase of 12 words or fewer, so the table fits on screen without scrolling.\n`
+                    + `2. A "# Summary" heading that answers the question above directly, with "## Security concerns", "## Outdated or dead", and "## Overlap" subsections. Put the detail there rather than in the table.\n`
+                    + `3. A "# Recommended actions" heading listing what to remove, update, or replace, in priority order.\n`
+                    + group('Enabled extensions', listing.filter((e) => e.type === 'extension' && e.enabled))
+                    + group('Disabled extensions', listing.filter((e) => e.type === 'extension' && !e.enabled))
+                    + group('Apps', listing.filter(isApp))
+                    + group('Themes', listing.filter((e) => e.type === 'theme'));
+
+                navigator.clipboard.writeText(prompt).then(() => {
+                    // Hold the width so the toolbar does not reflow while the label is swapped
+                    const label = button.innerHTML;
+                    button.style.width = `${button.offsetWidth}px`;
+                    button.textContent = 'Copied!';
+                    setTimeout(() => { button.innerHTML = label; button.style.width = ''; }, 3000);
+                }).catch(() => openText(prompt));
+            });
+
+            // Text-only listing
+            document.getElementById('showTextOnly').addEventListener('click', function () {
+                // One labeled line, skipped when there is no value
+                const line = (label, value) => value ? `\n${label}: ${value}` : '';
+
+                const entries = listing.map((extension) => `${extension.name} ${extension.version}${extension.enabled ? '' : ' (disabled)'}`
+                    + (isShown('show-ids') ? line('ID', extension.id) : '')
+                    + line('Description', extension.description)
+                    + (isShown('show-permissions') ? line('Permissions', extension.permissions.join(', ')) : '')
+                    + line('Store URL', extension.storeUrl)
+                    + line('CRX link', extension.crxLink)
+                    + (isShown('show-stats-icons') ? line('Stats link', extension.statsLink) : '')
+                    + (isShown('show-security-icons') ? line('Security report', extension.securityLink) : '')).join('\n\n');
+
+                openText(`Installed extensions\nExported 11/28/2026 12:30:26 PM\n\n${entries}\n`);
+            });
+
+            // Help
+            document.getElementById('showHelp').addEventListener('click', function () {
+                openPopup('Help', `
+                    .page { max-width: 72ch; }
+                    .page h1 { margin: 0 0 8px; font-family: var(--font-display); font-weight: 600; font-size: 32px; }
+                    .page h2 { margin: 28px 0 6px; font-family: var(--font-display); font-weight: 600; font-size: 20px; }
+                    .page p { margin: 0 0 10px; }
+                    .fine-print { font-size: 13px; color: var(--muted); }`, `
+                    <h1>Help</h1>
+                    <p>Extensions are listed in tables by whether they are enabled. Themes and legacy Chrome Apps have their own sections. Click a name to open its store page.</p>
+                    <p>Web apps added with "Install app" are not visible to extensions, so open chrome://apps or edge://apps to see those.</p>
+
+                    <h2>Buttons</h2>
+                    <p><strong>Text-only listing</strong> opens every extension as plain text, including CRX download links, ready to copy, print, or save.</p>
+                    <p><strong>Download JSON</strong> saves the full listing, including IDs, descriptions, and all links.</p>
+                    <p><strong>Download CSV</strong> saves the same listing as a file that opens in Excel or any spreadsheet app.</p>
+                    <p><strong>Copy AI prompt</strong> copies a ready-made prompt to your clipboard. Paste it into any AI assistant and it will review each extension by name and ID, flag known security or privacy concerns, and suggest any worth removing. Only names, versions, IDs, store names, and permissions are included. Nothing is sent anywhere by the extension. You choose where to paste it. If the clipboard is blocked, the prompt opens as text to copy by hand.</p>
+
+                    <h2>Show</h2>
+                    <p><strong>IDs</strong> shows the ID column. Click an ID to copy it, for example to use in a browser policy.</p>
+                    <p><strong>Permissions</strong> shows the Permissions column: what each extension can access, such as tabs or storage, followed by the websites it can read and change. When on, permissions are also included in the text-only listing. The AI prompt, JSON, and CSV always include them.</p>
+                    <p><strong>Stats links</strong> link to each extension's statistics on <a href="https://chrome-stats.com" target="_blank">Chrome-Stats.com</a> or <a href="https://edge-stats.com" target="_blank">Edge-Stats.com</a>, with user counts, ratings, and history.</p>
+                    <p><strong>Security reports</strong> link to a <a href="https://crxaminer.tech" target="_blank">CRXaminer</a> analysis of the extension, covering its permissions, risk rating, and the remote servers it contacts. CRXaminer only covers extensions from the Chrome Web Store.</p>
+
+                    <h2>CRX files</h2>
+                    <p>Browsers block CRX downloads started from a local HTML file, so CRX links are listed as text only. Download them with a tool like wget or curl. Extensions installed from a CRX file do not update automatically, so installing from the Chrome Web Store or Edge Add-ons is recommended.</p>
+
+                    <h2>Disclaimer</h2>
+                    <p class="fine-print">The author of Extension Exporter is not affiliated with Chrome-Stats.com, Edge-Stats.com, or CRXaminer. The author makes no guarantee regarding their effectiveness or accuracy. All information provided by these tools is based on data available from the respective platforms and automated analysis tools. Always review extension permissions and ratings before installation.</p>`,
+                    // Help is prose, so the window only needs to fit its 72-character lines
+                    Math.min(800, screen.availWidth));
+            });
+        });
+    </script>
+</body>
+
+</html>
