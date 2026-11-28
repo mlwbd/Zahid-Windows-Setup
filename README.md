@@ -36,17 +36,18 @@ description: >-
 
 <mark style="color:yellow;">**Download a Custom Windows Build**</mark>
 
-* Visit [Ghost Spectre](https://ghostclouds.xyz/wp/w11-24h2-pro/) for a lightweight, customizable Windows version.
+* Visit [Ghost Spectre](https://ghostclouds.xyz/wp/w11-24h2-pro/) for a lightweight, customizable Windows version (Prefer LTSC iot).
 * Extract the downloaded file using the provided password.
 
 <mark style="color:yellow;">**Backup Drivers**</mark>
 
-* Use [Iobit Driver Booster](https://www.teamos.xyz/search/1847348/?q=iobit+driver+booster\&o=date) to backup drivers.
+* Almost all drivers get installed automatically after a fresh Windows install and 1–2 reboots.
 * [<mark style="color:red;">Fix Driver Problems</mark>](https://www.thewindowsclub.com/download-drivers-for-unknown-devices-or-hardware)
 
 <mark style="color:yellow;">**Choose the Version**</mark>
 
 * Opt for the **Pro Compact + Defender** version for optimal performance.
+* Superlite for old pc and fast perfromance
 
 <mark style="color:yellow;">**Fresh Installation or Upgrade**</mark>
 
@@ -77,8 +78,7 @@ description: >-
       ```powershell
       irm https://get.activated.win | iex
       ```
-* Restore Drivers: Use Iobit Driver Booster. Update touchpad or display drivers if needed.
-  * **For Touchpad Issues**: Update **Synoptic Touchpad** via Microsoft Store.
+* **For Touchpad Issues**: Update **Synoptic Touchpad** via Microsoft Store.
 
 #### <mark style="color:yellow;">Remove Legacy Software</mark> <a href="#id-12-remove-legacy-software" id="id-12-remove-legacy-software"></a>
 
@@ -173,214 +173,42 @@ description: >-
 
 ### <mark style="color:green;">2.1 - Installing from Ghost Toolbox</mark>
 
-* Install MS- Store, Calculator, Photos, Paint, Snip & Sketch, Sticky Notes, Telegram\
-  ![Alt text](https://imgur.com/7YmOo34.png)
-* Install Browser
 * Chrome/Mozilla/Edge (Install Webview its necessary for some Microsoft features, also remove Edge if you want)
 
-<details>
+### <mark style="color:green;">2.2 - Installing from Other Sources (Most Apps are Alternate in Rust, Fast & Open Source)</mark>
 
-<summary>📸 Screenshots</summary>
-
-![Alt text](https://imgur.com/OIPzZd1.png)\
-![Alt text](https://imgur.com/D2Lh7A8.png)\
-![Alt text](https://imgur.com/Ber3MVF.png)
-
-</details>
-
-* Install Nilesoft Shell (Fixing Right Click Menu) & Choose Dark or Ghost Configs
-
-<details>
-
-<summary>📸 Screenshots</summary>
-
-![Alt text](https://imgur.com/A2iwJnQ.png)\
-![Alt text](https://imgur.com/r2WwynK.png)\
-![Alt text](https://imgur.com/WZNPOq3.png)
-
-</details>
-
-### <mark style="color:green;">2.2 - Installing from Microsoft Store</mark>
-
-1. [Notepad](https://apps.microsoft.com/detail/9MSMLRH6LZF3?hl=en-us\&gl=IN\&ocid=pdpshare)
-2. [Nanazip](https://apps.microsoft.com/detail/9N8G7TSCL18R?hl=en\&gl=IN\&ocid=pdpshare) (for unzip)
-3. [Microsoft TODO ](https://apps.microsoft.com/detail/9nblggh5r558?hl=en-US\&gl=US)(todo app)
+1. [Raven ](https://github.com/mjishnu/Raven)(MS Store Alternate work without account)
+2. [Rustyfiles](https://github.com/gelenmedya/rustyfiles) (File Explorer + zip + everything + quicklook + taskbar + dock + task manager)
+3. [Fastpad](https://github.com/coccor/Fastpad) (Notpad Alternate in Rust)
 4. [PC Manager](https://apps.microsoft.com/detail/9pm860492szd?hl=en-US\&gl=US) (windows utility)
-5. [ShareX](https://apps.microsoft.com/detail/9NBLGGH4Z1SP?hl=en-us\&gl=IN\&ocid=pdpshare) (for screenshot & recording)
-6. [Fluent Search](https://apps.microsoft.com/detail/9NK1HLWHNP8S?hl=en-us\&gl=IN\&ocid=pdpshare) (Launcher)
+5. [Zilum ](https://github.com/dbeilin/Zilum)(for Screenshot in Rust + disable prntscrn)
+6. [Adb App Control](https://adbappcontrol.com/en/#download) (removing bloatware from mobile)
+7. [Bibata Cursor](https://github.com/ful1e5/Bibata_Cursor) (Custom Windows Cursor)
+8. [Bulk Crap Uninstaller](https://www.bcuninstaller.com/) (Uninstaller)
+9. [Ezviz Studio](https://support.ezviz.com/download) (for camera control)
+10. [Everything](https://www.voidtools.com/) (Search Files)
+11. [HTTP Toolkit](https://httptoolkit.com/) (network debugging)
+12. [Mister Download Manager](https://misterdownloadmanager.com/) (Download Manager + Torrent + yt-dlp)
+13. [Microsoft Office](https://filecr.com/windows/office-c2r-install/) (Productivity Suite, use [this](https://github.com/misal1337/windows-chosen-utilities) to dl iso and later activate with MAS)
+14. [GenOffice](https://genoffice.ai/) (All in one Office + PDF + Markdown Alternate)
+15. [ArtCraft Products](https://getartcraft.com/) (Rust Alternate for Office + PDF Reader)
+16. [PaintCraft](https://github.com/replicraft/PaintCraft) (Paint Alternate)
+17. [Capacities](https://capacities.io/) (Note-taking)
+18. [PC Manger](https://pcmanager.microsoft.com/en-us) (Windows Utility)
+19. [QuickShare](https://www.android.com/intl/en_in/better-together/quick-share-app/) (Transfer between Phone & PC)
+20. [Xender](https://www.xender.com/) (File Transfer)
+21. [Towavue](https://github.com/sheetau/towavue) (Photo Viwer in Rust)
+22. [TMPlayer](https://tmplayer.org/) (Telegram Video Player)
+23. [PecoFence ](https://github.com/DayuanJiang/PecoFence)(Desktop Organization)
+24. [Sumatra PDF](https://www.sumatrapdfreader.org/) (PDF Reader)
+25. [BarePDF ](https://woffluon.github.io/BarePDF/)(Sumatra Rust Alternate)
+26. [VLC](https://www.videolan.org/vlc/) (Video Player)
+27. [Nitrate](https://nitrate.renner.dev/) (libmpv Rust Video Player)
+28. [UniGetUI ](https://github.com/marticliment/UniGetUI)(for Updating Apps)
+29. [Winfsp](https://winfsp.dev/) (File System Proxy)
+30. [Duck](https://github.com/itsfatduck/optimizerDuck) Optimizer (Windows Optimisation)
 
-### <mark style="color:green;">2.3 - Installing from Other Sources</mark>
 
-1. [Adb App Control](https://adbappcontrol.com/en/#download) (removing bloatware from mobile)
-2. [Anydesk](https://anydesk.com/) (for remote access)
-3. [Bibata Cursor](https://github.com/ful1e5/Bibata_Cursor) (Custom Windows Cursor)
-4. [Bulk Crap Uninstaller](https://www.bcuninstaller.com/) (Uninstaller)
-5. [Chrome Remote Desktop](https://remotedesktop.google.com/) (for remote access)
-6. [Ezviz Studio](https://support.ezviz.com/download) (for camera control)
-7. [Everything](https://www.voidtools.com/) (Search Files)
-8. [Everything Toolbar](https://github.com/srwi/EverythingToolbar) (Search Bar)
-9. [Git](https://git-scm.com/) (version control)
-10. [HTTP Toolkit](https://httptoolkit.com/) (network debugging)
-11. [IDM from TeamOS](https://www.teamos.xyz/search/1848235/?q=internet+download+manager\&o=date) / [IDM from Lrepacks ](https://lrepacks.net/repaki-programm-dlya-interneta/56-internet-download-manager-repack.html)(Download Manager)
-12. [IObit Uninstaller](https://www.teamos.xyz/search/1848240/?q=Iobit+uninstaller\&o=date) (Uninstaller)
-13. [Microsoft Office](https://filecr.com/windows/office-c2r-install/) (Productivity Suite)
-14. [Obsidian](https://obsidian.md/) (Note-taking)
-15. [PDF Gear](https://pdfgear.com/) (PDF Reader)
-16. [PotPlayer ](https://potplayer.daum.net/)(Media Player for m3u8)
-17. [PowerToys](https://learn.microsoft.com/en-us/windows/powertoys/) (System Utilities)
-18. [Python](https://www.python.org/) (Programming Language)
-19. [Qbittorent ](https://www.qbittorrent.org/download)(Torrent Download)
-20. [QuickShare](https://www.android.com/intl/en_in/better-together/quick-share-app/) (Transfer between Phone & PC)
-21. [QuickLook](https://pooi.moe/QuickLook/) (File Preview)
-22. [Stardock Fences](https://www.teamos.xyz/search/1869120/?q=stardock+fences\&o=date) (Desktop Organization)
-23. [Sumatra PDF](https://www.sumatrapdfreader.org/) (PDF Reader)
-24. [UniGetUI ](https://github.com/marticliment/UniGetUI)(for Updating Apps)
-25. [Winfsp](https://winfsp.dev/) (File System Proxy)
-26. [WinSetView](https://github.com/LesFerch/WinSetView) (File Explorer Settings)
-
-### <mark style="color:green;">2.4 - Customizing Software Settings</mark>
-
-> _Most software settings are user-specific and straightforward to configure. Detailed setup instructions can typically be found on the respective software's official website._
->
-> _while installing mod software, first disable all settings of virus & threat protection_
-
-<details>
-
-<summary>Telegram</summary>
-
-* Settings -> Advanced Settings -> Ask Path to Download
-
-</details>
-
-<details>
-
-<summary>Notpad</summary>
-
-* Settings -> Opening Notpad ->  When Notpad Starts -> start new session & discard unsaved changes
-
-</details>
-
-<details>
-
-<summary>Nanazip</summary>
-
-<img src="https://i.imgur.com/nQrwqrb.png" alt="" data-size="original">
-
-</details>
-
-<details>
-
-<summary>Sharex</summary>
-
-* Settings -> Application Settings -> Settings -> Import [this](https://raw.githubusercontent.com/mlwbd/Zahid-Windows-Setup/refs/heads/main/Windows%20App%20Settings/ShareX-backup.7z)
-* Change Screenshot Folders to Pictures
-* Add Shortcut to Desktop
-
-</details>
-
-<details>
-
-<summary>Everything</summary>
-
-* Set new window hotkey to `ctrl + space`&#x20;
-* set view to large files for better view
-* paste [this ](https://cdn.jsdelivr.net/gh/mlwbd/Zahid-Windows-Setup@main/Windows%20App%20Settings/Everything.ini)file to _%APPDATA%\Everything_
-
-</details>
-
-<details>
-
-<summary>IDM</summary>
-
-* Use[ IDM Backup Manager](https://www.softpedia.com/get/PORTABLE-SOFTWARE/System/Backup-and-Recovery/Portable-IDM-Backup-Manager.shtml#download) for backup-restore settings
-* Use [this ](https://raw.githubusercontent.com/mlwbd/Zahid-Windows-Setup/refs/heads/main/Windows%20App%20Settings/IDM_6.4x_Crack_v19.7.exe)tool by Ali.dbg to update and other utility
-* Downloads -> Option -> Connection -> Max Connection = 2
-
-</details>
-
-<details>
-
-<summary>Obsidian</summary>
-
-* Just keep the  `.obsidian/` folder same across devices it will bring all settings with notes and with extensions. and extension setup is available on there respective github page.
-* for more obsidian setup visit this [Youtube Channel](https://youtu.be/rAkerV8rlow?si=_ZqKoBLCcc8sHTdo) & his [Github](https://github.com/CyanVoxel?tab=repositories).
-* download my [obsidian folder ](https://raw.githubusercontent.com/mlwbd/Zahid-Windows-Setup/refs/heads/main/Windows%20App%20Settings/obsidian-backup.7z)zip , it does not contain data.json for google drive sync plugin
-* [checkout ](https://github.com/stravo1/obsidian-gdrive-sync)how to setup google drive plugin
-
-<img src="https://i.imgur.com/EuY5red.png" alt="" data-size="original">
-
-</details>
-
-<details>
-
-<summary>Powertoys</summary>
-
-* Just turn on apps which you will need
-* File Locksmith & Power Renamer
-
-</details>
-
-<details>
-
-<summary>Qbittorent</summary>
-
-* Turn of seeding after complete download and remove the file from the list
-
-</details>
-
-<details>
-
-<summary>Quickshare</summary>
-
-* Download directory to Desktop
-
-</details>
-
-<details>
-
-<summary>Quicklook</summary>
-
-* Install [Plugins](https://github.com/QL-Win/QuickLook/wiki/Available-Plugins)
-
-</details>
-
-<details>
-
-<summary>Stardock Fences</summary>
-
-* How to [backup & Restore](https://support.stardock.com/space/SHC/1416429609/Backup+of+Fences+Configuration+Settings)
-* Restore HKCU & HKLM [registry entries](https://raw.githubusercontent.com/mlwbd/Zahid-Windows-Setup/main/Windows%20App%20Settings/Fences%20Registry.7z) .
-
-</details>
-
-<details>
-
-<summary>Sumatra PDF</summary>
-
-* Settings -> Advanced Options -> Paste All content from [this ](https://raw.githubusercontent.com/mlwbd/Zahid-Windows-Setup/refs/heads/main/Windows%20App%20Settings/SumatraPDF-settings.txt)& Save.
-
-</details>
-
-<details>
-
-<summary>Winfsp</summary>
-
-* Download [Rclone](https://rclone.org/downloads/) & setup google drive with onscreen prompts ([get help](https://rclone.org/drive/)).
-* Create Rclone config by opening CMD at `C:\Users\Zahid\Downloads\Programs\rclone-v1.67.0-windows-amd64`
-* Mount rclone by opening cmd at same location/config location and type&#x20;
-* `rclone mount gtb: X:`
-
-</details>
-
-<details>
-
-<summary>Winsetview</summary>
-
-* I prefer tiles view, sort by name & group none.
-* Download [this ](https://raw.githubusercontent.com/mlwbd/Zahid-Windows-Setup/refs/heads/main/Windows%20App%20Settings/Backup-Winsetview.7z)registry -> place it to `C:\Users\Zahid\AppData\Roaming\WinSetView\Backup`
-* &#x20;Restore through app.
-
-</details>
 
 ***
 
@@ -388,21 +216,16 @@ description: >-
 
 * I prefer _Chrome & Firefox_
 * Setup Sync between mobile & PC for Chrome & Firefox
-* Extension [List ](https://raw.githubusercontent.com/mlwbd/Zahid-Windows-Setup/refs/heads/main/Windows%20App%20Settings/Extension-List.7z)for Chrome & install same for Firefox
+* Extension [List](https://raw.githubusercontent.com/mlwbd/Zahid-Windows-Setup/refs/heads/main/Windows%20App%20Settings/Extension%20Export%202026-11-28%2012-30-26.html) for Chrome & install same for Firefox
 * Use [Proton VPN](https://chromewebstore.google.com/detail/proton-vpn-fast-secure/jplgfhpmjnbigmhklmmbgecoobifkmpa) for vpn
 * Import [Ublock ](https://raw.githubusercontent.com/mlwbd/Zahid-Windows-Setup/main/Windows%20App%20Settings/ublock-settings.7z)Settings
 * Copy [Paste ](https://raw.githubusercontent.com/mlwbd/Zahid-Windows-Setup/refs/heads/main/Windows%20App%20Settings/Enhancer-for-Youtube.txt)Enhancer for Youtube Settings
-* Userscript [List ](https://raw.githubusercontent.com/mlwbd/Zahid-Windows-Setup/main/Windows%20App%20Settings/violentmonkey.zip)with Settings
+* Userscript Settings restore from dropbox sync in ScriptCat
 
 ***
 
 ## 4️⃣ Setting Up Android on Windows <a href="#id-4-setting-up-android" id="id-4-setting-up-android"></a>
 
-* WSA build by [MustardChef ](https://github.com/MustardChef/WSABuilds)_(Install KSU with Gapps build)_
-* Installation instructions available on github
-* Google Play Games for PC Custom Build by [MustardChef](https://github.com/MustardChef/GPGPCToolkit) _(Project Still in Progress)_
-* [AOW Tools ](https://apps.microsoft.com/detail/9nxm6552h2ql?hl=en-US\&gl=US)for Installaing APK, File Transfer & Management _(Allow adb in dev options)_
-* [WSA System Control ](https://apps.microsoft.com/detail/9pfctfq8v8c3?hl=en-US\&gl=US)for managing WSA Session
-* Install LawnChair Launcher
+* [ApkStart](https://github.com/RoutineMiku/apkstart)
 
 ***
