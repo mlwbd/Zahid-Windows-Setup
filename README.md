@@ -157,8 +157,7 @@ description: >-
 <mark style="color:yellow;">**Turn off Search Highlights:**</mark>
 
 ![Alt text](https://imgur.com/7P9xzpe.png)\
-![Alt text](https://imgur.com/bW6U9KV.png)\
-![Alt text](https://imgur.com/EVXdfti.png)
+![Alt text](https://imgur.com/bW6U9KV.png)<br>
 
 #### <mark style="color:yellow;">Additional Resources:</mark>
 
@@ -178,35 +177,38 @@ description: >-
 ### <mark style="color:green;">2.2 - Installing from Other Sources (Most Apps are Alternate in Rust, Fast & Open Source)</mark>
 
 1. [Raven ](https://github.com/mjishnu/Raven)(MS Store Alternate work without account)
-2. [Rustyfiles](https://github.com/gelenmedya/rustyfiles) (File Explorer + zip + everything + quicklook + taskbar + dock + task manager)
+2. [Rustyfiles](https://github.com/gelenmedya/rustyfiles) (File Explorer + zip + everything + quicklook + taskbar + dock + + Awake)
 3. [Fastpad](https://github.com/coccor/Fastpad) (Notpad Alternate in Rust)
-4. [PC Manager](https://apps.microsoft.com/detail/9pm860492szd?hl=en-US\&gl=US) (windows utility)
-5. [Zilum ](https://github.com/dbeilin/Zilum)(for Screenshot in Rust + disable prntscrn)
-6. [Adb App Control](https://adbappcontrol.com/en/#download) (removing bloatware from mobile)
-7. [Bibata Cursor](https://github.com/ful1e5/Bibata_Cursor) (Custom Windows Cursor)
-8. [Bulk Crap Uninstaller](https://www.bcuninstaller.com/) (Uninstaller)
-9. [Ezviz Studio](https://support.ezviz.com/download) (for camera control)
-10. [Everything](https://www.voidtools.com/) (Search Files)
-11. [HTTP Toolkit](https://httptoolkit.com/) (network debugging)
-12. [Mister Download Manager](https://misterdownloadmanager.com/) (Download Manager + Torrent + yt-dlp)
-13. [Microsoft Office](https://filecr.com/windows/office-c2r-install/) (Productivity Suite, use [this](https://github.com/misal1337/windows-chosen-utilities) to dl iso and later activate with MAS)
+4. [Zilum ](https://github.com/dbeilin/Zilum)(for Screenshot in Rust + disable prntscrn)
+5. [Adb App Control](https://adbappcontrol.com/en/#download) (removing bloatware from mobile)
+6. [Bibata Cursor](https://github.com/ful1e5/Bibata_Cursor) (Custom Windows Cursor)
+7. [Bulk Crap Uninstaller](https://www.bcuninstaller.com/) (Uninstaller)
+8. [Ezviz Studio](https://support.ezviz.com/download) (for camera control)
+9. [Everything](https://www.voidtools.com/) (Search Files)
+10. [HTTP Toolkit](https://httptoolkit.com/) (network debugging)
+11. [Mister Download Manager](https://misterdownloadmanager.com/) (Download Manager + Torrent + yt-dlp)
+12. [Microsoft Office](https://filecr.com/windows/office-c2r-install/) (Productivity Suite, use [this](https://github.com/misal1337/windows-chosen-utilities) to dl iso and later activate with MAS)
+13. [MassDesk](https://github.com/jauzin23/MassDesk)(Office product download + Activation)
 14. [GenOffice](https://genoffice.ai/) (All in one Office + PDF + Markdown Alternate)
 15. [ArtCraft Products](https://getartcraft.com/) (Rust Alternate for Office + PDF Reader)
 16. [PaintCraft](https://github.com/replicraft/PaintCraft) (Paint Alternate)
 17. [Capacities](https://capacities.io/) (Note-taking)
-18. [PC Manger](https://pcmanager.microsoft.com/en-us) (Windows Utility)
-19. [QuickShare](https://www.android.com/intl/en_in/better-together/quick-share-app/) (Transfer between Phone & PC)
-20. [Xender](https://www.xender.com/) (File Transfer)
-21. [Towavue](https://github.com/sheetau/towavue) (Photo Viwer in Rust)
-22. [TMPlayer](https://tmplayer.org/) (Telegram Video Player)
-23. [PecoFence ](https://github.com/DayuanJiang/PecoFence)(Desktop Organization)
-24. [Sumatra PDF](https://www.sumatrapdfreader.org/) (PDF Reader)
-25. [BarePDF ](https://woffluon.github.io/BarePDF/)(Sumatra Rust Alternate)
-26. [VLC](https://www.videolan.org/vlc/) (Video Player)
-27. [Nitrate](https://nitrate.renner.dev/) (libmpv Rust Video Player)
-28. [UniGetUI ](https://github.com/marticliment/UniGetUI)(for Updating Apps)
-29. [Winfsp](https://winfsp.dev/) (File System Proxy)
-30. [Duck](https://github.com/itsfatduck/optimizerDuck) Optimizer (Windows Optimisation)
+18. [QuickShare](https://www.android.com/intl/en_in/better-together/quick-share-app/) (Transfer between Phone & PC)
+19. [Xender](https://www.xender.com/) (File Transfer)
+20. [Towavue](https://github.com/sheetau/towavue) (Photo Viwer in Rust)
+21. [TMPlayer](https://tmplayer.org/) (Telegram Video Player)
+22. [PecoFence ](https://github.com/DayuanJiang/PecoFence)(Desktop Organization)
+23. [Sumatra PDF](https://www.sumatrapdfreader.org/) (PDF Reader)
+24. [BarePDF ](https://woffluon.github.io/BarePDF/)(Sumatra Rust Alternate)
+25. [VLC](https://www.videolan.org/vlc/) (Video Player)
+26. [Nitrate](https://nitrate.renner.dev/) (libmpv Rust Video Player)
+27. [Winget-tui](https://github.com/shanselman/winget-tui) (for Updating Apps)
+28. [Winfsp](https://winfsp.dev/) (File System Proxy)
+29. [Duck](https://github.com/itsfatduck/optimizerDuck) Optimizer (Windows Optimisation)
+30. [FluentCleaner](https://github.com/builtbybel/FluentCleaner)(Cleaner App)
+31. [quill](https://github.com/shinycake/quill) (Telegram Alternative in Rust)
+32. [Argus](https://github.com/Ray-lea/Argus) (Task Manager in Rust)
+33. LetRecovery (backup & recovery tool)
 
 
 
