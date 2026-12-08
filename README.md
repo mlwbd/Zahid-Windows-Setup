@@ -43,6 +43,7 @@ description: >-
 
 * Almost all drivers get installed automatically after a fresh Windows install and 1–2 reboots.
 * [<mark style="color:red;">Fix Driver Problems</mark>](https://www.thewindowsclub.com/download-drivers-for-unknown-devices-or-hardware)
+* [Alpha10 WinRepair](https://github.com/A10Computer/WinRepair#-english) (Windows Repair Tool. It is a toolbox to fix common Windows problems quickly)
 
 <mark style="color:yellow;">**Choose the Version**</mark>
 
@@ -199,16 +200,17 @@ description: >-
 21. [TMPlayer](https://tmplayer.org/) (Telegram Video Player)
 22. [PecoFence ](https://github.com/DayuanJiang/PecoFence)(Desktop Organization)
 23. [Sumatra PDF](https://www.sumatrapdfreader.org/) (PDF Reader)
-24. [BarePDF ](https://woffluon.github.io/BarePDF/)(Sumatra Rust Alternate)
+24. [cotapdf ](https://github.com/robexe7/cotapdf)(pdf reader in Rust)
 25. [VLC](https://www.videolan.org/vlc/) (Video Player)
 26. [Nitrate](https://nitrate.renner.dev/) (libmpv Rust Video Player)
 27. [Winget-tui](https://github.com/shanselman/winget-tui) (for Updating Apps)
-28. [Winfsp](https://winfsp.dev/) (File System Proxy)
-29. [Duck](https://github.com/itsfatduck/optimizerDuck) Optimizer (Windows Optimisation)
-30. [FluentCleaner](https://github.com/builtbybel/FluentCleaner)(Cleaner App)
-31. [quill](https://github.com/shinycake/quill) (Telegram Alternative in Rust)
-32. [Argus](https://github.com/Ray-lea/Argus) (Task Manager in Rust)
-33. LetRecovery (backup & recovery tool)
+28. [Altair App Store](https://github.com/dcryptoniun/AltairAppStore) (app store winget in rust)
+29. [Winfsp](https://winfsp.dev/) (File System Proxy)
+30. [Duck](https://github.com/itsfatduck/optimizerDuck) Optimizer (Windows Optimisation)
+31. [FluentCleaner](https://github.com/builtbybel/FluentCleaner)(Cleaner App)
+32. [quill](https://github.com/shinycake/quill) (Telegram Alternative in Rust)
+33. [Argus](https://github.com/Ray-lea/Argus) (Task Manager in Rust)
+34. [LetRecovery ](https://github.com/NORMAL-EX/LetRecovery)(backup & recovery tool)
 
 
 
